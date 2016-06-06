@@ -1,6 +1,6 @@
 The following script should clone and fully compile GAP, the Semigroups package and all of its dependencies.  It's verified working on Debian Testing, as of 2016-05-29.  It will clone the `unstable-3.0` branch (change `unstable-3.0` to your preferred branch if you want a different one), which contains an interface to the C++ library [SemigroupPlusPlus](https://github.com/james-d-mitchell/semigroupsplusplus).
 
-Some software is required on the target computer for everything to start work.  These include:
+Some software is required on the target computer for everything to work.  This includes:
 git,
 mercurial,
 autoconf,
@@ -11,6 +11,7 @@ graphviz,
 LaTeX,
 libtool,
 and make.
+
 If you're using a Linux distribution with APT (e.g. Debian/Ubuntu/Mint) then the following command should automatically install all the software you need (`texlive-full` might take a while):
 ```bash
 sudo apt-get install autoconf build-essential curl graphviz libtool libgmp-dev texlive-full
