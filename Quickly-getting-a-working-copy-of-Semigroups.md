@@ -20,7 +20,7 @@ sudo apt-get install autoconf build-essential curl graphviz libtool libgmp-dev t
 Once you have all the right software installed, run [this script](http://www-circa.mcs.st-and.ac.uk/~mct25/gap/quick-clone-semigroups.sh) or copy and paste the following lines into your terminal:
 ```bash
 SEMIGROUPSPLUSPLUS_BR=master
-DIGRAPHS_BR=0.5.1
+DIGRAPHS_BR=stable-0.5
 IO=io-4.4.6
 GAPDOC=GAPDoc-1.5.1
 ORB=orb-4.7.6
@@ -76,8 +76,9 @@ cd profiling
 ./configure $PKG_FLAGS
 make
 cd ..
-hg clone https://bitbucket.org/james-d-mitchell/digraphs -r $DIGRAPHS_BR
+git clone https://github.com/gap-packages/Digraphs.git digraphs
 cd digraphs
+git checkout --track origin/$DIGRAPHS_BR
 ./autogen.sh
 ./configure $PKG_FLAGS
 make
@@ -89,4 +90,3 @@ cd ../..
 
 make manuals
 ```
-
