@@ -27,6 +27,8 @@ ORB=orb-4.7.6
 GENSS=genss-1.6.4
 GRAPE=grape4r7
 
+PKG_FLAGS="CFLAGS=-O3 CXXFLAGS=-O3"
+
 git clone https://github.com/gap-packages/Semigroups.git semigroups
 cd semigroups
 git checkout unstable-3.0
