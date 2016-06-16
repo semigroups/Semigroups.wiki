@@ -1,5 +1,10 @@
 It is **highly recommended** that you always run GAP in 64-bit mode, which should be the default on any modern PC.  However, if you want to try GAP in 32-bit mode, here's how you do it:
 
+First make sure you have a multi-arch compiler installed.  On Debian/Ubuntu you can get this with the command
+```
+sudo apt-get install gcc-multilib g++-multilib
+```
+
 Install GAP the usual way, but when you come to do the `./configure` command, use the line
 ```
 ./configure ABI=32 --host=i686-linux-gnumake
