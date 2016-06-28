@@ -2,7 +2,6 @@ The following script should clone and fully compile GAP, the Semigroups package 
 
 Some software is required on the target computer for everything to work.  This includes:
 git,
-mercurial,
 autoconf,
 curl,
 GMP,
@@ -14,7 +13,7 @@ and make.
 
 If you're using a Linux distribution with APT (e.g. Debian/Ubuntu/Mint) then the following command should automatically install all the software you need (`texlive-full` might take a while):
 ```bash
-sudo apt-get install autoconf build-essential curl graphviz libtool libgmp-dev texlive-full
+sudo apt-get install autoconf build-essential curl git graphviz libtool libgmp-dev texlive-full
 ```
 
 Once you have all the right software installed, run [this script](http://www-circa.mcs.st-and.ac.uk/~mct25/gap/quick-clone-semigroups.sh) or copy and paste the following lines into your terminal:
