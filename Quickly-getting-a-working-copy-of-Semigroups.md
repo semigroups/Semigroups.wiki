@@ -10,7 +10,6 @@ graphviz,
 LaTeX,
 libtool,
 and make.
-
 If you're using a Linux distribution with APT (e.g. Debian/Ubuntu/Mint) then the following command should automatically install all the software you need (`texlive-full` might take a while):
 ```bash
 sudo apt-get install autoconf build-essential curl git graphviz libtool libgmp-dev texlive-full
