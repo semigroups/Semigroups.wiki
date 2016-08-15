@@ -30,7 +30,7 @@ PKG_FLAGS="CFLAGS=-O3 CXXFLAGS=-O3"
 git clone https://github.com/gap-packages/Semigroups.git semigroups
 cd semigroups
 git checkout unstable-3.0
-if [ -d src ]; then cd src; git clone -b $SEMIGROUPSPLUSPLUS_BR https://github.com/james-d-mitchell/semigroupsplusplus.git; mv semigroupsplusplus semigroups++; cd ..; fi
+if [ -d src ]; then cd src; git clone -b $SEMIGROUPSPLUSPLUS_BR https://github.com/james-d-mitchell/semigroupsplusplus.git; cd ..; fi
 cd ..
 
 # Download and compile GAP
