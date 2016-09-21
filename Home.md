@@ -3,3 +3,5 @@ Welcome to the Semigroups wiki!
 * [Quickly getting a working copy of Semigroups](https://github.com/gap-packages/Semigroups/wiki/Quickly-getting-a-working-copy-of-Semigroups)
 
 * [Building GAP and its packages in 32-bit mode](https://github.com/gap-packages/Semigroups/wiki/Building-GAP-and-its-packages-in-32-bit-mode)
+
+* [Valgrind](https://github.com/gap-packages/Semigroups/wiki/Valgrind)
