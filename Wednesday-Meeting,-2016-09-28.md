@@ -26,7 +26,7 @@ permutation groups.
 
 James presented his talk "Computing maximal subsemigroups of finite semigroups"
 which he's going to present at the [AMS
-meeting](http://www.ams.org/meetings/sectional/2210_program.html) in Colorado.
+meeting](http://www.ams.org/meetings/sectional/2235_program.html) in Colorado.
 
 We started working on our individual tasks:
 * Fernando Flores Brito -- Random algorithms of semigroups
