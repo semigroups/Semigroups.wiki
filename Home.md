@@ -5,3 +5,5 @@ Welcome to the Semigroups wiki!
 * [Building GAP and its packages in 32-bit mode](https://github.com/gap-packages/Semigroups/wiki/Building-GAP-and-its-packages-in-32-bit-mode)
 
 * [Valgrind](https://github.com/gap-packages/Semigroups/wiki/Valgrind)
+
+* [Minutes of the Wednesday Meetings](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting-Minutes)
