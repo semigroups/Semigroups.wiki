@@ -7,3 +7,5 @@ Welcome to the Semigroups wiki!
 * [Valgrind](https://github.com/gap-packages/Semigroups/wiki/Valgrind)
 
 * [Minutes of the Wednesday Meetings](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting-Minutes)
+
+* [Upcoming conferences](https://github.com/gap-packages/Semigroups/wiki/Conferences)
