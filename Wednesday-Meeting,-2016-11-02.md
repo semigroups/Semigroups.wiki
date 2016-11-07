@@ -17,8 +17,8 @@ Lecture Theatre D
 ### Minutes ###
 
 Alexander announced GAP release plans - version 4.8.6 will be released next
-week, with a feature that unfortunately breaks
-[Smallsemi](http://www-groups.mcs.st-andrews.ac.uk/~jamesm/smallsemi.php).
+week (in order to replace version 4.8.5 which unfortunately broke
+[Smallsemi](http://www-groups.mcs.st-andrews.ac.uk/~jamesm/smallsemi.php)).
 James confirmed that we have no plans to make a Semigroups release before then.
 Version 4.8.7 will not be released before January, and will hopefully be
 followed shortly by version 4.9, which will include a new build system.
