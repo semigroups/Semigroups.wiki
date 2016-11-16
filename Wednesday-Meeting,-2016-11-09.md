@@ -23,8 +23,10 @@ is held this afternoon in Theatre A, and all are welcome to attend.
 The
 [Nikolaus conference 2016](http://www.math.rwth-aachen.de/Nikolaus2016/index.html)
 will be held in Aachen, 9-10 December.  Aachen is the birthplace of the
-30-year-old GAP project, and at least Markus and Wilf are planning to go, as
-well as Colva Roney-Dougal who will be speaking.
+30-year-old GAP project, and at least Markus and Wilf are planning to go.
+
+The [Workshop on Permutation Groups: Methods and Applications](https://www.math.uni-bielefeld.de/~baumeist/wop2017/en/)
+will be held in Bielefeld, 12-14 January. Colva Roney-Dougal who will be speaking.
 
 We updated the group on what we've all been working on:
 * Chris Russell -- Implementation of E-Unitary inverse semigroups, turning
