@@ -19,7 +19,7 @@ Lecture Theatre D
 Alexander updated us on recent developments:
 * The Homebrew installer has been updated for GAP 4.8.6
 * [Pierre-Philippe Dechant](http://maths.york.ac.uk/www/pd583) from York will be
-  visiting 12-13 January.  He will hopefully host a workshop while here.
+  visiting 12-13 January.  He will hopefully give a talk while here.
 * Updates to the GAP Software Carpentry lesson:
   [blog post](http://software-carpentry.org/blog/2016/11/gap-lesson.html),
   [more info](http://blogs.cs.st-andrews.ac.uk/alexk/2016/11/22/publishing-software-carpentry-lesson-on-gap/).
