@@ -18,13 +18,13 @@ Finn Smith sends his apologies by email; he has an exam this afternoon.
 The meeting started at 14:00.
 
 Alexander filled us in on some news on the GAP front:
-* The Jenkins system is being updated, so package updates are not being tested
+* The Jenkins system is being updated, so package updates are not being picked up and tested
 automatically; however, there is still a nightly test of the `master` branch.
-* Alexander is now a fully qualified Software Carpentry instructor, and there may
-be more workshops in St Andrews.
-* An agenda for the upcoming ICMS conference is being created now, and should
-feature at least 50% organised time.  Coding sprints and so on can be added to
-the agenda (James suggested that a Semigroups sprint could be included).
+* Alexander is now a fully qualified Software Carpentry and Data Carpentry instructor, and there may
+be more workshops in St Andrews in 2017.
+* An agenda for the upcoming [ICMS workshop](http://opendreamkit.org/meetings/2017-01-16-ICMS/)
+is being created now, and should feature 50% time for tutorials/demonstrations and 50% time
+for coding and documentation sprints (James suggested that a Semigroups sprint could be included).
 
 Isabella came by to say hello at 14:13, and left to work for her exams.
 
