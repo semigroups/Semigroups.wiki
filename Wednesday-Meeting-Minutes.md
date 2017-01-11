@@ -50,8 +50,8 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [2017-02-01](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-02-01)
 * [2017-01-25](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-01-25)
 * [2017-01-18](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-01-18)
-* [2017-01-11](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-01-11)
 -->
+* [2017-01-11](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-01-11)
 * [2017-01-04](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-01-04)
 *  2016-12-28 - *No meeting*
 *  2016-12-21 - *No meeting*
