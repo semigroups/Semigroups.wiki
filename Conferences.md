@@ -1,10 +1,13 @@
 The following upcoming conferences may be of interest to Semigroups users and
 contributors.
-
+<!--
 [Workshop on Permutation Groups: Methods and Applications](http://www.math.uni-bielefeld.de/~baumeist/wop2017/en/)
 -- Bielefeld University, Germany, 12-14 January 2017
 
 [Computational Mathematics with Jupyter](http://opendreamkit.org/meetings/2017-01-16-ICMS/) -- ICMS, Edinburgh, 16-20 January 2017
+-->
+[BCTCS 2017 - British Colloquium for Theoretical Computer Science 2017](https://bctcs2017.cs.st-andrews.ac.uk/)
+-- St Andrews, Scotland, 26-28 April 2017
 
 [PASCO 2017 - International Workshop on Parallel Symbolic Computation](http://sigsam.org/PASCO/2017/)
 -- Kaiserslautern, Germany, 23-24 July 2017
