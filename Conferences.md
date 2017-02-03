@@ -6,6 +6,10 @@ contributors.
 
 [Computational Mathematics with Jupyter](http://opendreamkit.org/meetings/2017-01-16-ICMS/) -- ICMS, Edinburgh, 16-20 January 2017
 -->
+
+[SCM 2017 - Scottish Combinatorics Meeting 2017](http://turnbull.mcs.st-and.ac.uk/~nik/scm/index.html)
+-- St Andrews, Scotland, 24-25 April 2017
+
 [BCTCS 2017 - British Colloquium for Theoretical Computer Science 2017](https://bctcs2017.cs.st-andrews.ac.uk/)
 -- St Andrews, Scotland, 26-28 April 2017
 
