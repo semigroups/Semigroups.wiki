@@ -40,7 +40,6 @@ computational digraph problems with us.
 
 Around 9 Mar there will be a colloquium about the Monster group.
 
-The week of 13 Mar there is likely to be an OpenDreamKit workshop, including
-Sage Days.
+On w/b 13 March there will be Sage-GAP Days 85 in France: https://wiki.sagemath.org/days85.
 
 The meeting ended around 17:30.
