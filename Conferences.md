@@ -13,6 +13,9 @@ contributors.
 [BCTCS 2017 - British Colloquium for Theoretical Computer Science 2017](https://bctcs2017.cs.st-andrews.ac.uk/)
 -- St Andrews, Scotland, 26-28 April 2017
 
+[AAA94+NSAC 2017 - 94th Workshop on General Algebra, in conjunction with the 5th Novi Sad Algebraic Conference](https://sites.dmi.uns.ac.rs/aaa94nsac2017/)
+-- Novi Sad, Serbia, 15-18 June 2017
+
 [PASCO 2017 - International Workshop on Parallel Symbolic Computation](http://sigsam.org/PASCO/2017/)
 -- Kaiserslautern, Germany, 23-24 July 2017
 
