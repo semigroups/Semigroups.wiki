@@ -10,6 +10,7 @@ Lecture Theatre D
 * Fernando Flores Brito
 * Finn Smith
 * Isabella Scott
+* James Mitchell
 * Julius Jonušas
 * Luke Elliott
 * Michael Torpey
