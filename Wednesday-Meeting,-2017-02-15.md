@@ -43,4 +43,6 @@ We discussed what we've been working on and what we're doing this afternoon:
 
 Markus turned up at 14:50. Markus, James, and Wilf discussed James's [Pull Request 1130 on GAP](https://github.com/gap-system/gap/pull/1130), which addresses [Issue #251 on the Semigroups package](https://github.com/gap-packages/Semigroups/issues/251). Markus will comment on the PR with the results of this discussion, and James will make the necessary changes so that it can be merged.
 
+Markus and James also spoke about computing automorphism groups of finite semigroups.
+
 <!-- James and Julius depart at 15:10 to continue work on their joint paper.-->
