@@ -1,0 +1,43 @@
+Wednesday Meeting, 2017-02-15
+=============================
+Lecture Theatre D
+-----------------
+
+### Attending ###
+* Alexander Levine
+* Chris Russell
+* Collin Bleak
+* Isabella Scott
+* James Mitchell
+* Julius Jonušas
+* Luke Elliott
+* Simon Tollman (first visit)
+* Wilf Wilson
+
+### Absent (due to illness) ###
+* Fernando Flores Brito
+* Finn Smith
+* Michael Torpey
+
+### Minutes ###
+The meeting started at 14:05.
+
+We discussed what we've been working on and what we're doing this afternoon:
+* Wilf Wilson -- Has been thinking about how to efficiently compute the partial
+  order of L-classes (or R-classes) of a finite semigroup, in certain cases.
+  This has arisen in relation to work on generating sets for direct products.
+  Today Wilf will write some code to implement these ideas.
+* Julius Jonusas -- Has not been programming recently. He will discuss some
+  ideas with James today.
+* Chris Russell -- Has been focused on SMSTC. Writing tests for his E-unitary
+  inverse semigroups implementation in the Semigroups package.
+* Isabella Scott -- Writing tests for her matchings implementation in the
+  Digraphs package.
+* Luke Elliott and Alex Levine -- Are awaiting new tasks. They will be adding
+  Python bindings for libsemigroups.
+* James Mitchell -- Has made a change to libsemigroups that Michael has been
+  waiting for. James and Julius have been writing a paper together which
+  describe their `ClosureSemigroup' variation of the Froidure-Pin algorithm.
+
+<!-- James and Julius depart at 15:00 to continue work on their joint paper.-->
+
