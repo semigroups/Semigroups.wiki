@@ -45,4 +45,6 @@ Markus turned up at 14:50. Markus, James, and Wilf discussed James's [Pull Reque
 
 Markus and James also spoke about computing automorphism groups of finite semigroups.
 
+Markus and Chris depart at 15:25.
+
 <!-- James and Julius depart at 15:10 to continue work on their joint paper.-->
