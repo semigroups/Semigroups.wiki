@@ -49,3 +49,5 @@ Markus and James also spoke about computing automorphism groups of finite semigr
 * Markus and Chris depart at 15:25.
 * James and Julius depart at 15:40 to continue work on their joint paper. Simon leaves at the same time.
 * Collin retires to his office at 15:50.
+
+The meeting ends at 17:15.
