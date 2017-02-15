@@ -29,8 +29,8 @@ We all discussed what we've been working on and what we're doing this afternoon:
 * Julius Jonusas -- Would be interested in getting back into GAP-related
   development; a few things unfinished from when he was working with us before,
   and will discuss with James what problems might be solved.
-* Wilf Wilson -- Thinking about generating sets for Wreath products and other
-  semigroups/monoids, and how it could be easier to find generators.
+* Wilf Wilson -- Thinking about how to find generating sets for direct products
+  of semigroups which are not monoids.
 * Collin Bleak -- C++ project on libraries of graphs; working with Fernando and
   James on AAA package for GAP.
 * Finn Smith -- Just found a bug in translational hulls code, fixing it now.
