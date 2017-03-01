@@ -24,8 +24,7 @@ Isabella Scott dropped by briefly at 14:10 to mention that she's busy this
 afternoon.
 
 Alexander gave a brief announcement:
-GAP 4.8.7 should be released next week; it will contain a few bugfixes and a
-chance for several packages to re-release.
+GAP 4.8.7 is planned to be released in March (hopefully in 1-2 weeks); it will contain [a few bugfixes](https://github.com/gap-system/gap/milestone/13?closed=1) and updates for [nearly 20 packages](https://github.com/gap-system/gap/wiki/Package-updates-status).
 
 Alexander left at 14:15.
 
