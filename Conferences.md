@@ -16,11 +16,8 @@ contributors.
 [BCTCS 2017 - British Colloquium for Theoretical Computer Science 2017](https://bctcs2017.cs.st-andrews.ac.uk/)
 -- St Andrews, Scotland, 26-28 April 2017
 
-[GAP Days Fall 2017](http://gapdays.de/gapdays2017-fall/)
--- University of Siegen, Germany, 30 August-8 September 2017
-
 [GAP Days Spring 2017](http://gapdays.de/gapdays2017-spring/)
--- RWTH Aachen University, Germany, 29 May-2 June 2017
+-- RWTH Aachen University, Germany, 29 May - 2 June 2017
 
 [AAA94+NSAC 2017 - 94th Workshop on General Algebra, in conjunction with the 5th Novi Sad Algebraic Conference](https://sites.dmi.uns.ac.rs/aaa94nsac2017/)
 -- Novi Sad, Serbia, 15-18 June 2017
@@ -30,3 +27,6 @@ contributors.
 
 [ISSAC 2017 - International Symposium on Symbolic and Algebraic Computation](http://issac-conference.org/2017/)
 -- Kaiserslautern, Germany, 25-28 July 2017
+
+[GAP Days Fall 2017](http://gapdays.de/gapdays2017-fall/)
+-- University of Siegen, Germany, 30 August - 8 September 2017
