@@ -30,7 +30,6 @@ system.
 We discussed upcoming GAP Days workshops, and other conferences.
 
 We have recently been working on:
-* **Alexander Konovalov** -- 
 * **Chris Russell** -- Finishing McAlister triples code, and Digraphs functions
 * **Fernando Flores Brito** -- Finished identities code, making pull request
 * **James Mitchell** -- Writing documentation and tests for libsemigroups
