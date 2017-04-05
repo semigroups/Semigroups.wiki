@@ -1,4 +1,4 @@
-Wednesday Meeting, 2017-03-22
+Wednesday Meeting, 2017-03-29
 =============================
 Lecture Theatre D
 -----------------
@@ -37,7 +37,7 @@ We have recently been working on:
 * **Michael Torpey** -- Finished libsemigroups PR; now making a Semigroups PR
 * **Simon Tollman** -- Working on gaplint with James Mitchell
 * **Tim Bailey** -- Familiarising himself with GAP
-* **Wilf Wilson** -- Correcting a few issues in Semigroups and  Digraphs
+* **Wilf Wilson** -- Correcting a few issues in Semigroups and Digraphs
 
 We discussed coding style in GAP (multi-line strings etc.)
 
