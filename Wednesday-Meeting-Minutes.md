@@ -38,8 +38,8 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [2017-04-26](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-04-26)
 * [2017-04-19](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-04-19)
 * [2017-04-12](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-04-12)
-* [2017-04-05](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-04-05)
 -->
+* [2017-04-05](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-04-05)
 * [2017-03-29](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-03-29)
 * [2017-03-22](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-03-22)
 * [2017-03-15](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting,-2017-03-15)
