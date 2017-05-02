@@ -8,3 +8,5 @@ NEXT_MEETING="Wednesday-Meeting,-$DATE.md"
 
 cp $LAST_MEETING $NEXT_MEETING
 sed -i "s/20..\-..\-../$DATE/g" $NEXT_MEETING
+
+ln -sf $NEXT_MEETING latest-meeting.md
