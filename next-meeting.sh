@@ -1,0 +1,10 @@
+#!/bin/bash
+
+DATE=$(date --rfc-3339=date)
+sed -i "3i* [[$DATE|Wednesday Meeting, $DATE]]" Wednesday-Meeting-Minutes.md
+
+LAST_MEETING=$(ls Wednesday-Meeting,-* | sort | tail -1)
+NEXT_MEETING="Wednesday-Meeting,-$DATE.md"
+
+cp $LAST_MEETING $NEXT_MEETING
+sed -i "s/20..\-..\-../$DATE/g" $NEXT_MEETING
