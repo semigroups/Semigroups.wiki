@@ -25,4 +25,4 @@ Finn left around 14:35.
 
 We went about our individual tasks, helping each other out when necessary.
 
-The meeting finished around 17:30.
+The meeting finished around 16:45.
