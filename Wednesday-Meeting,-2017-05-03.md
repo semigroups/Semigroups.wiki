@@ -4,13 +4,15 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
+* Alexander Konovalov
 * Fernando Flores Brito
 * Michael Torpey
 * Wilf Wilson
 
 ### Minutes ###
 The meeting started at 14:05. Michael appeared at 14:28 after an encounter with
-the police.
+the police. Alexander stopped by for a few minutes before 15:00 - he will have
+more time for GAP in the coming weeks.
 
 #### Fernando ####
 
