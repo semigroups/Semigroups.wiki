@@ -5,6 +5,7 @@ Lecture Theatre D
 
 ### Attending ###
 * Fernando Flores Brito
+* Michael Torpey
 * Wilf Wilson
 
 ### Minutes ###
@@ -26,7 +27,7 @@ monoid whose action has no fixed points.
 
 Today Fernando will be investigating the congruences of the wreath product.
 
-#### Wilf ####
+#### Wilf ####
 
 Wilf has updated the Travis tests for the Semigroups package in accordance with
 what was discussed last week. In particular, there are now four different suites
