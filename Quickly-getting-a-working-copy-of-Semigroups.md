@@ -1,4 +1,4 @@
-The following script should clone and fully compile GAP, the Semigroups package and all of its dependencies.  It's verified working on Debian Testing, as of 2016-05-29.  It will clone the `unstable-3.0` branch (change `unstable-3.0` to your preferred branch if you want a different one), which contains an interface to the C++ library [SemigroupPlusPlus](https://github.com/james-d-mitchell/semigroupsplusplus).
+The following script should clone and fully compile GAP, the Semigroups package and all of its dependencies.  It's verified working on Debian Testing, as of 2016-05-29.  It will clone the `unstable-3.0` branch (change `unstable-3.0` to your preferred branch if you want a different one), which contains an interface to the C++ library [libsemigroups](https://github.com/james-d-mitchell/libsemigroups).
 
 Some software is required on the target computer for everything to work.  This includes:
 git,
