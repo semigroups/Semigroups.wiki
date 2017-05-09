@@ -15,7 +15,7 @@ If you're using a Linux distribution with APT (e.g. Debian/Ubuntu/Mint) then the
 sudo apt-get install autoconf build-essential curl git graphviz libtool libgmp-dev texlive-full
 ```
 
-Once you have all the right software installed, run [this script](http://www-circa.mcs.st-and.ac.uk/~mct25/gap/quick-clone-semigroups.sh) or copy and paste the following lines into your terminal:
+Once you have all the right software installed, run [[this script|quick-clone-semigroups.sh]] or copy and paste the following lines into your terminal:
 ```bash
 GAP_BR=master
 LIBSEMIGROUPS_BR=master
