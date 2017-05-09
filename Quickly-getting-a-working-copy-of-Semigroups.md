@@ -17,28 +17,28 @@ sudo apt-get install autoconf build-essential curl git graphviz libtool libgmp-d
 
 Once you have all the right software installed, run [this script](http://www-circa.mcs.st-and.ac.uk/~mct25/gap/quick-clone-semigroups.sh) or copy and paste the following lines into your terminal:
 ```bash
-SEMIGROUPSPLUSPLUS_BR=master
-DIGRAPHS_BR=stable-0.5
+GAP_BR=master
+LIBSEMIGROUPS_BR=master
+DIGRAPHS_BR=stable-0.7
 IO=io-4.4.6
 GAPDOC=GAPDoc-1.5.1
 ORB=orb-4.7.6
 GENSS=genss-1.6.4
-GRAPE=grape4r7
+GITHUB=https://github.com/
+#GITHUB=git@github.com:
 
 PKG_FLAGS="CFLAGS=-O3 CXXFLAGS=-O3"
 
-git clone https://github.com/gap-packages/Semigroups.git semigroups
+git clone "$GITHUB"gap-packages/Semigroups.git semigroups
 cd semigroups
-git checkout unstable-3.0
-if [ -d src ]; then cd src; git clone -b $SEMIGROUPSPLUSPLUS_BR https://github.com/james-d-mitchell/semigroupsplusplus.git; cd ..; fi
+git checkout master
+if [ -d src ]; then cd src; git clone -b $LIBSEMIGROUPS_BR "$GITHUB"james-d-mitchell/libsemigroups.git; cd ..; fi
 cd ..
 
 # Download and compile GAP
-git clone -b stable-4.8 https://github.com/gap-system/gap.git
+git clone -b $GAP_BR "$GITHUB"gap-system/gap.git
 cd gap
-git remote add james https://github.com/james-d-mitchell/gap.git
-git fetch james
-git checkout -t james/fix-semi-iso
+./autogen.sh
 ./configure --with-gmp=system
 make
 mkdir pkg
@@ -63,20 +63,13 @@ cd ..
 curl -O http://www.gap-system.org/pub/gap/gap4/tar.gz/packages/$GENSS.tar.gz
 tar xzf $GENSS.tar.gz
 rm $GENSS.tar.gz
-curl -O http://www.gap-system.org/pub/gap/gap4/tar.gz/packages/$GRAPE.tar.gz
-tar xzf $GRAPE.tar.gz
-rm $GRAPE.tar.gz
-cd grape
-./configure $PKG_FLAGS
-make
-cd ..
-git clone https://github.com/gap-packages/profiling.git
+git clone "$GITHUB"gap-packages/profiling.git
 cd profiling
 ./autogen.sh
 ./configure $PKG_FLAGS
 make
 cd ..
-git clone https://github.com/gap-packages/Digraphs.git digraphs
+git clone "$GITHUB"gap-packages/Digraphs.git digraphs
 cd digraphs
 git checkout --track origin/$DIGRAPHS_BR
 ./autogen.sh
@@ -85,8 +78,10 @@ make
 cd ../../..
 mv semigroups gap/pkg
 cd gap/pkg/semigroups
-if [ -d src ]; then ./autogen.sh; ./configure; make; fi
+if [ -d src ]; then ./autogen.sh; ./configure; make $PKG_FLAGS; fi
 cd ../..
 
 make manuals
+
+echo "DigraphsMakeDoc(); SemigroupsMakeDoc(); quit; quit;" | bin/gap.sh
 ```
