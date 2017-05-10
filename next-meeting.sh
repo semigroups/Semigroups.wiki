@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DATE=$(date --rfc-3339=date)
+DATE=$(date +%F)
 sed -i "3i* [[$DATE|Wednesday Meeting, $DATE]]" Wednesday-Meeting-Minutes.md
 
 LAST_MEETING=$(ls Wednesday-Meeting,-* | sort | tail -1)
