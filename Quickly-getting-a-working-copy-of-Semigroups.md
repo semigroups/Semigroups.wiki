@@ -83,5 +83,5 @@ cd ../..
 
 make manuals
 
-echo "DigraphsMakeDoc(); SemigroupsMakeDoc(); quit; quit;" | bin/gap.sh
+echo "LoadPackage("digraphs", false); LoadPackage("semigroups", false); DigraphsMakeDoc(); SemigroupsMakeDoc(); quit; quit;" | bin/gap.sh
 ```
