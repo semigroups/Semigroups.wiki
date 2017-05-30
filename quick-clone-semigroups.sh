@@ -3,7 +3,7 @@ set -e
 
 GAP_BR=master
 LIBSEMIGROUPS_BR=master
-DIGRAPHS_BR=stable-0.7
+DIGRAPHS_BR=master
 IO=io-4.4.6
 GAPDOC=GAPDoc-1.5.1
 ORB=orb-4.7.6
