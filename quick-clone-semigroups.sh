@@ -53,9 +53,8 @@ cd profiling
 ./configure $PKG_FLAGS
 make
 cd ..
-git clone "$GITHUB"gap-packages/Digraphs.git digraphs
+git clone -b $DIGRAPHS_BR "$GITHUB"gap-packages/Digraphs.git digraphs
 cd digraphs
-git checkout --track origin/$DIGRAPHS_BR
 ./autogen.sh
 ./configure $PKG_FLAGS
 make
