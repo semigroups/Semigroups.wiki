@@ -17,14 +17,14 @@ The meeting started around 14:00.
 After a discussion of object-oriented programming, we discussed what we have
 been/are working on:
 
-| Participant | Activity | 
-| --- | --- | 
-| Alex Levine | Revise pull request on libsemigroups | 
-| Chris Russell | Matrices | 
-| James Mitchell | Changes to libsemigroups | 
-| Luke Elliott | Revise pull request on libsemigroups | 
-| Michael Torpey | Meet of two congruences by generating pairs | 
-| Wilf Wilson | Reviewing Michael's pull request about lattices | 
+Participant | Activity
+--- | ---
+Alex Levine | Revise pull request on libsemigroups
+Chris Russell | Matrices
+James Mitchell | Changes to libsemigroups
+Luke Elliott | Revise pull request on libsemigroups
+Michael Torpey | Meet of two congruences by generating pairs
+Wilf Wilson | Reviewing Michael's pull request about lattices
 
 Semigroups 3.0.7 was released on Monday with bugfixes.
 
