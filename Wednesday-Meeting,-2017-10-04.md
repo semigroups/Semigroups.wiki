@@ -23,7 +23,7 @@ Alex Levine    | Revise pull request on libsemigroups
 Chris Russell  | Matrices
 James Mitchell | Changes to libsemigroups
 Luke Elliott   | Revise pull request on libsemigroups
-Michael Torpey | Meet of two congruences by generating pairs
+Michael Torpey | Fixing pull request about lattices
 Wilf Wilson    | Reviewing Michael's pull request about lattices
 
 Semigroups 3.0.7 was released on Monday with bugfixes.
@@ -31,3 +31,5 @@ Semigroups 3.0.7 was released on Monday with bugfixes.
 libsemigroups 0.5.2 was also released on Monday.
 
 Everyone worked on these tasks, helping each other as appropriate.
+
+The meeting ended around 17:47 after the last few people left.
