@@ -83,7 +83,7 @@ make
 cd ../../..
 mv semigroups gap/pkg
 cd gap/pkg/semigroups
-if [ -d src ]; then ./autogen.sh; ./configure; make $PKG_FLAGS; fi
+if [ -d src ]; then cd src/libsemigroups; ./autogen.sh; ./configure; cd ../..; ./autogen.sh; ./configure; make $PKG_FLAGS; fi
 cd ../..
 
 make manuals
