@@ -19,7 +19,8 @@ This change will be made in the `master` branch of GAP around the 1st November.
 The CoDiMa project has money available for mathematical software development, so
 anyone hoping to travel to visit a collaborator could apply for funding.  In
 addition, another Software Carpentry workshop will be held in St Andrews on the
-4-6 December this year.
+4-6 December this year (it was announced in the Research Computing Network 
+mailing list, to which you may subscribe [here](https://pat.st-andrews.ac.uk/mail/info/rescomp-network)).
 
 James arrived at about 15:30 briefly, and we discussed what we're working on
 today:
