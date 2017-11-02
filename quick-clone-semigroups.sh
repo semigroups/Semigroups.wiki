@@ -5,7 +5,7 @@ GAP_BR=master
 LIBSEMIGROUPS_BR=master
 DIGRAPHS_BR=master
 IO=io-4.4.6
-GAPDOC=GAPDoc-1.5.1
+GAPDOC=GAPDoc-1.6
 ORB=orb-4.7.6
 GENSS=genss-1.6.4
 GITHUB=https://github.com/
@@ -66,4 +66,4 @@ cd ../..
 
 make manuals
 
-echo "LoadPackage("digraphs", false); LoadPackage("semigroups", false); DigraphsMakeDoc(); SemigroupsMakeDoc(); quit; quit;" | bin/gap.sh
+echo "LoadPackage(\"digraphs\", false); LoadPackage(\"semigroups\", false); DigraphsMakeDoc(); SemigroupsMakeDoc(); quit; quit;" | bin/gap.sh
