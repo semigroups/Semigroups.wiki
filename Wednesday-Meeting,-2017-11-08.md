@@ -7,8 +7,14 @@ Lecture Theatre D
 * Ashley Clayton
 * Fernando Flores Brito
 * Chris Russell
+* Finn Smith
 * Michael Torpey
+
+### Apologies ###
+* James Mitchell
 * Wilf Wilson
+
+(both were at ICMS in Edinburgh attending a [Workshop on groups and generalisations](https://benmartinmaths.wordpress.com/workshop-on-groups-generalisations-and-applications-2/)).
 
 ### Minutes ###
 
