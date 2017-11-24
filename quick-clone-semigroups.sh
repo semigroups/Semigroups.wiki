@@ -6,7 +6,7 @@ LIBSEMIGROUPS_BR=master
 DIGRAPHS_BR=master
 IO=io-4.4.6
 GAPDOC=GAPDoc-1.6
-ORB=orb-4.7.6
+ORB_BR=master
 GENSS=genss-1.6.4
 GITHUB=https://github.com/
 #GITHUB=git@github.com:
@@ -30,6 +30,9 @@ cd pkg
 curl -O http://www.gap-system.org/pub/gap/gap4/tar.gz/packages/$GAPDOC.tar.gz
 tar xzf $GAPDOC.tar.gz
 rm $GAPDOC.tar.gz
+git clone "$GITHUB"gap-packages/primgrp.git
+git clone "$GITHUB"gap-packages/smallgrp.git
+git clone "$GITHUB"hulpke/transgrp.git
 curl -O http://www.gap-system.org/pub/gap/gap4/tar.gz/packages/$IO.tar.gz
 tar xzf $IO.tar.gz
 rm $IO.tar.gz
@@ -37,9 +40,7 @@ cd $IO
 ./configure $PKG_FLAGS
 make
 cd ..
-curl -O http://www.gap-system.org/pub/gap/gap4/tar.gz/packages/$ORB.tar.gz
-tar xzf $ORB.tar.gz
-rm $ORB.tar.gz
+git clone -b $ORB_BR "$GITHUB"gap-packages/orb.git
 cd $ORB
 ./configure $PKG_FLAGS
 make
