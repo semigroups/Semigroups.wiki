@@ -26,7 +26,7 @@ Once you have all the right software installed, run [[this script|quick-clone-se
 GAP_BR=master
 LIBSEMIGROUPS_BR=master
 DIGRAPHS_BR=master
-IO=io-4.4.6
+IO=io-4.5.1
 GAPDOC=GAPDoc-1.6
 ORB_BR=master
 GENSS=genss-1.6.4
@@ -64,6 +64,7 @@ make
 cd ..
 git clone -b $ORB_BR "$GITHUB"gap-packages/orb.git
 cd $ORB
+./autogen.sh
 ./configure $PKG_FLAGS
 make
 cd ..
