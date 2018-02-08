@@ -41,7 +41,7 @@ cd $IO
 make
 cd ..
 git clone -b $ORB_BR "$GITHUB"gap-packages/orb.git
-cd $ORB
+cd orb
 ./autogen.sh
 ./configure $PKG_FLAGS
 make
