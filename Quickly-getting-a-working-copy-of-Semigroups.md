@@ -30,6 +30,7 @@ IO=io-4.5.1
 GAPDOC=GAPDoc-1.6
 ORB_BR=master
 GENSS=genss-1.6.4
+SMALLSEMI=smallsemi-0.6.11
 GITHUB=https://github.com/
 #GITHUB=git@github.com:
 
@@ -77,6 +78,9 @@ cd profiling
 ./configure $PKG_FLAGS
 make
 cd ..
+curl -O http://www-groups.mcs.st-andrews.ac.uk/~jamesm/smallsemi/$SMALLSEMI.tar.gz
+tar xzf $SMALLSEMI.tar.gz
+rm $SMALLSEMI.tar.gz
 git clone -b $DIGRAPHS_BR "$GITHUB"gap-packages/Digraphs.git digraphs
 cd digraphs
 ./autogen.sh
