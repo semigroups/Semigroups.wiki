@@ -1,5 +1,13 @@
-The following upcoming conferences may be of interest to Semigroups users and
+The following conferences may be of interest to Semigroups users and
 contributors.
+
+## Upcoming conferences
+
+[International Conference on Semigroups](http://ics2018.campus.ciencias.ulisboa.pt)
+-- Lisbon, Portugal, 11-14 July 2018
+
+## Past conferences
+
 <!--
 [Workshop on Permutation Groups: Methods and Applications](http://www.math.uni-bielefeld.de/~baumeist/wop2017/en/)
 -- Bielefeld University, Germany, 12-14 January 2017
