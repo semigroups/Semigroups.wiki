@@ -5,6 +5,8 @@ contributors.
 
 [International Conference on Semigroups](http://ics2018.campus.ciencias.ulisboa.pt)
 -- Lisbon, Portugal, 11-14 July 2018
+[Workshop on interfacing (math) software with low level libraries](https://github.com/OpenDreamKit/OpenDreamKit/issues/251#issuecomment-374045390)
+-- Cernay-la-Ville, near Paris, France, April 30th-May 4th
 
 ## Past conferences
 
