@@ -15,7 +15,6 @@ Lecture Theatre D
 
 Participant           | Activity
 ---                   | ---
-
 James Mitchell        | Attempting to remove manual memory management from libsemigroup to make it more usable via Python
 Chris Russell         | Investigating presentations of factorisable semigroups
 Finn Smith            | Touching up libsemigroups graphs code
