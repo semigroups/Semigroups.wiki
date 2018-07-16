@@ -24,12 +24,12 @@ brew install git autoconf automake curl GMP graphviz libtool
 Once you have all the right software installed, run [[this script|quick-clone-semigroups.sh]] or copy and paste the following lines into your terminal:
 ```bash
 GAP_BR=master
-LIBSEMIGROUPS_BR=master
+LIBSEMIGROUPS_BR=stable-0.6
 DIGRAPHS_BR=master
 IO=io-4.5.1
-GAPDOC=GAPDoc-1.6
+GAPDOC=GAPDoc-1.6.1
 ORB_BR=master
-GENSS=genss-1.6.4
+GENSS=genss-1.6.5
 SMALLSEMI=smallsemi-0.6.11
 GITHUB=https://github.com/
 #GITHUB=git@github.com:
