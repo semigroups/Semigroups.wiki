@@ -1,5 +1,20 @@
-The following upcoming conferences may be of interest to Semigroups users and
+The following conferences may be of interest to Semigroups users and
 contributors.
+
+## Upcoming conferences
+
+
+[Workshop on interfacing (math) software with low level libraries](https://github.com/OpenDreamKit/OpenDreamKit/issues/251#issuecomment-374045390)
+-- Cernay-la-Ville, near Paris, France, April 30th-May 4th, 2018
+
+[Rhodesfest 81](https://u.cs.biu.ac.il/~margolis/Rhodes81/)
+-- Bar-Ilan University, Ramat Gan, Israel, June 4-7, 2018
+
+[International Conference on Semigroups](http://ics2018.campus.ciencias.ulisboa.pt)
+-- Lisbon, Portugal, 11-14 July 2018
+
+## Past conferences
+
 <!--
 [Workshop on Permutation Groups: Methods and Applications](http://www.math.uni-bielefeld.de/~baumeist/wop2017/en/)
 -- Bielefeld University, Germany, 12-14 January 2017
