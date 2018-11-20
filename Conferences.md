@@ -3,6 +3,13 @@ contributors.
 
 ## Upcoming conferences
 
+[GAP Days Spring 2019](https://www.gapdays.de/gapdays2019-spring/) --  
+University of Halle, Germany, March 18th-22nd, 2019
+
+
+
+## Past conferences
+
 
 [Workshop on interfacing (math) software with low level libraries](https://github.com/OpenDreamKit/OpenDreamKit/issues/251#issuecomment-374045390)
 -- Cernay-la-Ville, near Paris, France, April 30th-May 4th, 2018
@@ -12,8 +19,6 @@ contributors.
 
 [International Conference on Semigroups](http://ics2018.campus.ciencias.ulisboa.pt)
 -- Lisbon, Portugal, 11-14 July 2018
-
-## Past conferences
 
 <!--
 [Workshop on Permutation Groups: Methods and Applications](http://www.math.uni-bielefeld.de/~baumeist/wop2017/en/)
