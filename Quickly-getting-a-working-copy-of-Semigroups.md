@@ -42,7 +42,7 @@ PKG_FLAGS="CFLAGS=-O3 CXXFLAGS=-O3"
 git clone "$GITHUB"gap-packages/Semigroups.git semigroups
 cd semigroups
 git checkout master
-if [ -d src ]; then cd src; git clone -b $LIBSEMIGROUPS_BR "$GITHUB"james-d-mitchell/libsemigroups.git; cd ..; fi
+git clone -b $LIBSEMIGROUPS_BR "$GITHUB"libsemigroups/libsemigroups.git
 cd ..
 
 # Download and compile GAP
@@ -92,7 +92,9 @@ make
 cd ../../..
 mv semigroups gap/pkg
 cd gap/pkg/semigroups
-if [ -d src ]; then cd src/libsemigroups; ./autogen.sh; ./configure; cd ../..; ./autogen.sh; ./configure; make $PKG_FLAGS; fi
+./autogen.sh
+./configure
+make $PKG_FLAGS
 cd ../..
 
 make manuals
