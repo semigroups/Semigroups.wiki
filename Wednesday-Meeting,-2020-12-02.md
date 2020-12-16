@@ -22,7 +22,7 @@ Lecture Theatre D
 Participant                     | Activity
 ---                             | ---
 Marina Anagnostopoulou-Merkouri | Figuring out path compression for dominators algorithm
-Luke Elliott                    | Fixing [ModularProduct]() function
+Luke Elliott                    | Fixing [ModularProduct](https://github.com/digraphs/Digraphs/pull/354) function
 Ewan Gilligan                   | Working on graph colouring algorithm method selection in GAP
 James Mitchell                  | Working on new libsemigroups matrices, speeding up compilation of documentation
 Yann Peresse                    | Working on efficiency improvements to IsCryptoGroup 
