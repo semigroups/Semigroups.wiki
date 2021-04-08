@@ -28,7 +28,7 @@ Tom Conti-Leslie                | Reviewing Murray's pull request
 Ewan Gilligan                   | Working on another coloring algorithm
 James Mitchell                  | Talking to people about various things
 Yann Peresse                    | Working on the documentation for his crypto group method
-Finn Smith                      | Working on translation stuff
+Finn Smith                      | Working on translations stuff
 Michael Torpey                  | Reading a draft of a student's project & working on package manager
 Maria Tsalakou                  | Adding Knuth-Bendix functionality to pybind11 
 Murray Whyte                    | Working on 2 pull requests and on github actions for pybind11 
