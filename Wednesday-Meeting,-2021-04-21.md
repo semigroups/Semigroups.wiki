@@ -7,13 +7,16 @@ Lecture Theatre D
 
 * Marina Anagnostopoulou-Merkouri
 * Finn Buck
+* Reinis Cirpons
 * Tom Conti-Leslie
+* Ewan Gilligan
 * Samantha Harper
 * Alexander Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
 * Ben Spiers
+* Michael Torpey
 * Maria Tsalakou
 
 
