@@ -1,4 +1,4 @@
-The following script should clone and fully compile GAP, the `master` branch of the Semigroups package and all of its dependencies.  It's verified working on Debian Testing, as of 2016-05-29, and Mac OS 11.3.1.  It will clone the `master` branch (change `master` to your preferred branch if you want a different one), which contains an interface to the C++ library [libsemigroups](https://github.com/libsemigroups/libsemigroups).
+The following script should clone and fully compile GAP, the `master` branch of the Semigroups package and all of its dependencies.  It's verified working on Debian Testing, as of 2016-05-29, and Mac OS 11.3.1, as of 2021-06-16.  It will clone the `master` branch (change `master` to your preferred branch if you want a different one), which contains an interface to the C++ library [libsemigroups](https://github.com/libsemigroups/libsemigroups).
 
 Some software is required on the target computer for everything to work.  This includes:
 git,
