@@ -24,7 +24,7 @@ Finn Buck                       | Making some changes to some Digraphs pull requ
 Ewan Gilligan                   |
 Finn Smith                      | Writing his thesis
 Michael Torpey                  | Working on package manager
-Maria Tsalakou                  | Updating pybind11 files acoording to the chanhes in libsemigroups 2.0.0
+Maria Tsalakou                  | Updating pybind11 files according to the changes in libsemigroups 2.0.0
  
 
 The meeting began at about 14:05, and ended at about 17:00.

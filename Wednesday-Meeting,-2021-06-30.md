@@ -24,7 +24,7 @@ Reinis Cirpons                  | Working on the free band pull request
 Ewan Gilligan                   | Trying to improve some things in his code
 James Mitchell                  | Working with Maria on Todd Coxeter
 Finn Smith                      | Writing his thesis
-Maria Tsalakou                  | Working with James on Todd Coxeter
+Maria Tsalakou                  | Working with James
  
 
 The meeting began at about 14:05, and ended at about 17:00.
