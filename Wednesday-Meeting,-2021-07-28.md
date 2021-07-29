@@ -20,7 +20,6 @@ Lecture Theatre D
 ### Minutes ###
 Participant                     | Activity
 ---                             | ---
-                                |
 Marina Anagnostopoulou-Merkouri | Implementing her algorithms for congruences of graph inverse semigroups
 Reinis Cirpons                  | Reviewing the Tietze transformations pull request
 Ewan Gilligan                   | Gathering groups to exeriment on with the Schreier Sims implementation
