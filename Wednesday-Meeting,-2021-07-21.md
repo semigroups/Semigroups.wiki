@@ -7,8 +7,8 @@ Lecture Theatre D
 
 * Finn Buck
 * Ewan Gilligan
-* Finn Smith
 * James Mitchell
+* Finn Smith
 * Maria Tsalakou
 
 
