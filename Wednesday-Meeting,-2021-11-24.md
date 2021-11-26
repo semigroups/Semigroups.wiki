@@ -36,4 +36,4 @@ Finn Smith                      | Marking
 Maria Tsalakou                  | Working on presentations of inverse semigroups
 Michael Young                   | Discussing Euan's project with him
 
-The meeting began at about 14:05, and ended at about 17:00.
+The meeting began at about 14:05, and ended at about 17:30.
