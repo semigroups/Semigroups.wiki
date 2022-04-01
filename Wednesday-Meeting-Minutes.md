@@ -1,5 +1,8 @@
 Each Wednesday, authors and contributors of the Semigroups and Digraphs packages, along with anyone else interested, meet to discuss and work on GAP problems and development.  Minutes of these meetings can be found below.
 
+* [[2022-03-30|Wednesday Meeting, 2022-03-30]]
+* [[2022-03-23|Wednesday Meeting, 2022-03-23]]
+* [[2022-03-16|Wednesday Meeting, 2022-03-16]]
 * [[2022-03-09|Wednesday Meeting, 2022-03-09]]
 * [[2022-03-02|Wednesday Meeting, 2022-03-02]]
 * [[2022-02-23|Wednesday Meeting, 2022-02-23]]
