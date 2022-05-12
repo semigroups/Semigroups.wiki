@@ -28,4 +28,4 @@ Maria Tsalakou                  | Working on a proof for two sided congruences
 Murray Whyte                    | Finishing up his work for the VIP
 Michael Young                   | Helping participants with various tasks
 
-The meeting began at about 14:05, and ended at about 17:30. The participants gave short presentations about their work this semester.
+The meeting began at about 14:05, and ended at about 17:30.

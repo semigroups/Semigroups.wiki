@@ -34,4 +34,4 @@ Finn Smith                      | Marking and reviewing pull requests
 Maria Tsalakou                  | Working on low index congruences in semigroups
 Murray Whyte                    | Working on the technical report for the VIP
 
-The meeting began at about 14:05, and ended at about 17:30. The participants gave short presentations about their work this semester.
+The meeting began at about 14:05, and ended at about 17:30. 
