@@ -17,7 +17,7 @@ Lecture Theatre D
 ### Minutes ###
 Participant                     | Activity
 ---                             | ---
-James Mitchell                  | Talking to Michael about a project, writing some GAP code
+James Mitchell                  | Talking to Michael, writing some GAP code
 Finn Smith                      | Marking
 Maria Tsalakou                  | Writing proofs for the congruences paper
 Michael Young                   | Discussing a project idea with James, preparing for the year
