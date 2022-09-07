@@ -2,6 +2,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 
 ### 2022
 
+* [[2022-08-31|Wednesday Meeting, 2022-08-31]]
+* [[2022-08-24|Wednesday Meeting, 2022-08-24]]
+* [[2022-08-17|Wednesday Meeting, 2022-08-17]]
 * [[2022-08-10|Wednesday Meeting, 2022-08-10]]
 * [[2022-08-03|Wednesday Meeting, 2022-08-03]]
 * [[2022-07-27|Wednesday Meeting, 2022-07-27]]
