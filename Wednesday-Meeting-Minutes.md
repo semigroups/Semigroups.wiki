@@ -1,5 +1,7 @@
 Each Wednesday, authors and contributors of the Semigroups and Digraphs packages, along with anyone else interested, meet to discuss and work on GAP problems and development.  Minutes of these meetings can be found below.
 
+### 2022
+
 * [[2022-08-10|Wednesday Meeting, 2022-08-10]]
 * [[2022-08-03|Wednesday Meeting, 2022-08-03]]
 * [[2022-07-27|Wednesday Meeting, 2022-07-27]]
@@ -27,6 +29,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2022-01-26|Wednesday Meeting, 2022-01-26]]
 * [[2022-01-19|Wednesday Meeting, 2022-01-19]]
 * [[2022-01-12|Wednesday Meeting, 2022-01-12]]
+
+### 2021
+
 * [[2021-12-15|Wednesday Meeting, 2021-12-15]]
 * [[2021-12-08|Wednesday Meeting, 2021-12-08]]
 * [[2021-11-30|Wednesday Meeting, 2021-11-30]]
@@ -60,7 +65,6 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2021-05-12|Wednesday Meeting, 2021-05-12]]
 * [[2021-05-05|Wednesday Meeting, 2021-05-05]]
 * [[2021-04-28|Wednesday Meeting, 2021-04-28]]
-
 * [[2021-04-21|Wednesday Meeting, 2021-04-21]]
 * [[2021-04-14|Wednesday Meeting, 2021-04-14]]
 * [[2021-04-07|Wednesday Meeting, 2021-04-07]]
@@ -76,6 +80,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2021-01-20|Wednesday Meeting, 2021-01-20]]
 * [[2021-01-13|Wednesday Meeting, 2021-01-13]]
 * [[2021-01-06|Wednesday Meeting, 2021-01-06]]
+
+### 2020
+
 * [[2020-12-16|Wednesday Meeting, 2020-12-16]]
 * [[2020-12-09|Wednesday Meeting, 2020-12-09]]
 * [[2020-12-02|Wednesday Meeting, 2020-12-02]]
@@ -117,6 +124,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2020-02-19|Wednesday Meeting, 2020-02-19]]
 * [[2020-02-12|Wednesday Meeting, 2020-02-12]]
 * [[2020-02-05|Wednesday Meeting, 2020-02-05]]
+
+### 2019
+
 * [[2019-11-20|Wednesday Meeting, 2019-11-20]]
 * [[2019-11-13|Wednesday Meeting, 2019-11-13]]
 * [[2019-11-06|Wednesday Meeting, 2019-11-06]]
@@ -147,6 +157,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2019-02-06|Wednesday Meeting, 2019-02-06]]
 * [[2019-01-23|Wednesday Meeting, 2019-01-23]]
 * [[2019-01-16|Wednesday Meeting, 2019-01-16]]
+
+### 2018
+
 * [[2018-12-05|Wednesday Meeting, 2018-12-05]]
 * [[2018-11-28|Wednesday Meeting, 2018-11-28]]
 * [[2018-11-21|Wednesday Meeting, 2018-11-21]]
@@ -183,6 +196,9 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 * [[2018-01-24|Wednesday Meeting, 2018-01-24]]
 * [[2018-01-17|Wednesday Meeting, 2018-01-17]]
 * [[2018-01-10|Wednesday Meeting, 2018-01-10]]
+
+### 2017
+
 * [[2017-12-20|Wednesday Meeting, 2017-12-20]]
 * [[2017-12-13|Wednesday Meeting, 2017-12-13]]
 * [[2017-12-06|Wednesday Meeting, 2017-12-06]]
