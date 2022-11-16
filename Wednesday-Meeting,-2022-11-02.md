@@ -1,4 +1,4 @@
-Wednesday Meeting, 2022-11-01
+Wednesday Meeting, 2022-11-02
 =============================
 Lecture Theatre D
 -----------------
