@@ -15,7 +15,7 @@ Lecture Theatre D
 
 
 The meeting began at around 14:10.
-Alex announced:
+Olexandr announced:
 * GAP release 4.9.1 was released on 5th May, and recently announced on the GAP forum mailing list.
 * GAP 4.9.2 should be coming "soon"
 * There is currently a bug with NoMethodFound, where "return;" causes crashes
@@ -23,5 +23,5 @@ Alex announced:
 * Semigroups is not usable on Windows
 
 Michael and Wilf came to say hello, then left promptly.
-James and Alex took a look at the issue with Semigroups not working on Windows. This is now Issue #480.
-After Alex left at around 14:40, Finn and James returned to their offices to work and the meeting dissolved.
+James and Olexandr took a look at the issue with Semigroups not working on Windows. This is now Issue #480.
+After Olexandr left at around 14:40, Finn and James returned to their offices to work and the meeting dissolved.

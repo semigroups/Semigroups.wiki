@@ -36,4 +36,4 @@ Finn Smith                | Writing + reviewing any PRs that need it?
 Maria Tsalakou            | Doing more examples with change of reduction algorithm to patch proof
 Murray Whyte              | Working on 
 
-The meeting began at about 14:05. We introduced ourselves, having welcomed several new people (in particular, Simon). We switched from using Jitsi Meet to Teams which seemed to improve audio and video quality. We were then joined by Alex, who discussed the potential for work in upcoming VIP. The meeting ended at about 6pm.
+The meeting began at about 14:05. We introduced ourselves, having welcomed several new people (in particular, Simon). We switched from using Jitsi Meet to Teams which seemed to improve audio and video quality. We were then joined by Olexandr, who discussed the potential for work in upcoming VIP. The meeting ended at about 6pm.

@@ -23,4 +23,4 @@ James Mitchell            | working on Todd Coxeter
 Finn Smith                | working on BMat stuff
 Murray Whyte              | Miecelski graphs for Digraphs 
 
-The meeting began at about 14:05. Alex and Michael came by to teach a Software Carpentry lesson, but decided to postpone it because of low meeting numbers.
+The meeting began at about 14:05. Olexandr and Michael came by to teach a Software Carpentry lesson, but decided to postpone it because of low meeting numbers.
