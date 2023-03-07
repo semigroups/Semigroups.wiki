@@ -7,7 +7,7 @@ Lecture Theatre D
 
 * Finn Buck
 * Ewan Gilligan
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Finn Smith
 * Michael Torpey
@@ -22,7 +22,7 @@ Participant                     | Activity
 ---                             | ---
 Finn Buck                       | Wokring on his open PR on Digraphs and working on graph products on Digraphs
 Ewan Gilligan                   | Working on a tree stabilizer procedure
-Alexander Konovalov             | Discussing ideas for future VIP projects 
+Olexandr Konovalov              | Discussing ideas for future VIP projects 
 James Mitchell                  | Working on libsemigroups and on the python bindings for libsemigroups 
 Finn Smith                      | Editing prerecorded lectures for the new semester
 Michael Torpey                  | Marking masters reports and looking for ideas for student projects

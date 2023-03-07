@@ -11,7 +11,7 @@ Lecture Theatre D
 * Luke Elliott
 * Samantha Harper
 * Simon Jurina
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Chris Russell
 * Maria Tsalakou

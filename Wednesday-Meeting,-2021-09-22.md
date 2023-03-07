@@ -10,7 +10,7 @@ Lecture Theatre D
 * Joseph Edwards
 * Ewan Gilligan
 * Harry Jack
-* Alexander Konovalov
+* Olexandr Konovalov
 * Euan Lacy
 * Aidan Lau
 * Andrea Lee
@@ -34,7 +34,7 @@ Reinis Cirpons                  | Working on an issue, looking for a task
 Joseph Edwards                  | Participating in the GAP workshop
 Ewan Gilligan                   | Reading about the Froidure Pin algorithm
 Harry Jack                      | Participating in the GAP workshop 
-Alexander Konovalov             | Participating in the GAP workshop, looking for contributors for the YangBaxter package
+Olexandr Konovalov              | Participating in the GAP workshop, looking for contributors for the YangBaxter package
 Euan Lacy                       | Talking about his project with Michael and James and attending the GAP workshop
 Aidan Lau                       | Participating in the GAP workshop
 Andrea Lee                      | Participating in the GAP workshop

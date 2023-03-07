@@ -11,7 +11,7 @@ Lecture Theatre D
 * Ewan Gilligan
 * Harry Jack
 * Chris Jefferson
-* Alexander Konovalov
+* Olexandr Konovalov
 * Aidan Lau
 * Andrea Lee
 * James Mitchell
@@ -33,7 +33,7 @@ Luke Elliot                     | Writing the manual for the aaa package
 Ewan Gilligan                   | Working on his Froidure Pin implementation
 Harry Jack                      | Talking to James about tournaments and kings
 Chris Jefferson                 | Talking to Reinis about permutation groups 
-Alexander Konovalov             | Marking
+Olexandr Konovalov              | Marking
 Aidan Lau                       | Looking for a task
 Andrea Lee                      | Looking for new task
 James Mitchell                  | Talkign to people about their projects

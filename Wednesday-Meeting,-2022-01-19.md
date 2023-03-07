@@ -11,7 +11,7 @@ Lecture Theatre D
 * Joseph Edwards
 * Luke Elliot
 * Ewan Gilligan
-* Alexander Konovalov
+* Olexandr Konovalov
 * Artemis Konstantinidi
 * Andrea Lee
 * James Mitchell
@@ -35,7 +35,7 @@ Reinis Cirpons                  | Implementing permutation group intersections
 Joseph Edwards                  | Talking to James about his VIP tasks and project
 Luke Elliot                     | Setting up CI for the AAA package
 Ewan Gilligan                   | Working on Froidure Pin
-Alexander Konovalov             | Setting up CI for the AAA package with Luke
+Olexandr Konovalov              | Setting up CI for the AAA package with Luke
 Artemis Konstantinidi           | Working through the software carpentry workshops for git and GAP
 Andrea Lee                      | Talking to James about her VIP tasks and project
 James Mitchell                  | Discussing VIP projects and tasks with the participants

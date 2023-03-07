@@ -8,7 +8,7 @@ Lecture Theatre D
 * Ashley Clayton
 * Luke Elliott
 * Fernando Flores Brito
-* Alexander Konovalov
+* Olexandr Konovalov
 * Alexander Levine
 * James Mitchell
 * Chris Russell
@@ -28,11 +28,11 @@ Finn Smith            | Working on graphs in libsemigroups - in particular, impl
 Michael Torpey        | Fixing [bug](https://github.com/gap-packages/Semigroups/issues/450) in Semigroups/libsemigroups 
 
 
-We started the meeting at 14:05. Alexander Konovalov spoke at the beginning, encouraging us to update our GAP installations (which were a bit outdated), and to try developing on the master and stable branches of the GAP repository. 
+We started the meeting at 14:05. Olexandr Konovalov spoke at the beginning, encouraging us to update our GAP installations (which were a bit outdated), and to try developing on the master and stable branches of the GAP repository. 
 Recent release announcements for GAP can be found [here](https://mail.gap-system.org/pipermail/forum/2018/005665.html) and [here](https://mail.gap-system.org/pipermail/forum/2018/005649.html).
 
 He also mentioned some problems test building Semigroups on certain computers due to outdated compilers.
 There will be a [GAP days workshop](http://gapdays.de/gap-jupyter-days2018/) in St Andrews in June.
-After sharing this news/information Alexander left.
+After sharing this news/information Olexandr left.
 James arrived after 4 due to another meeting. 
 The meeting dissolved at around 6.

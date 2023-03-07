@@ -8,7 +8,7 @@ Lecture Theatre D
 * Reinis Cirpons
 * Luke Elliott
 * Julius Jonusas
-* Alex Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Chris Russell
 * Finn Smith
@@ -29,4 +29,4 @@ Maria Tsalakou            | Documentation and tests for [PR](https://github.com/
 
 The meeting began at 14:05. 
 James made a release of Semigroups on the 28th. We then discussed how to iterate paths in a graph efficiently.
-Alex Konovalov dropped by at about 15:15 to say hello and mention that the Semigroups release has been picked up. 
+Olexandr Konovalov dropped by at about 15:15 to say hello and mention that the Semigroups release has been picked up. 

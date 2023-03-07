@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * Finn Smith
@@ -16,7 +16,7 @@ Lecture Theatre D
 
 ### Minutes ###
 
-Alexander updated us on recent developments:
+Olexandr updated us on recent developments:
 * The Homebrew installer has been updated for GAP 4.8.6
 * [Pierre-Philippe Dechant](http://maths.york.ac.uk/www/pd583) from York will be
   visiting 12-13 January.  He will hopefully give a talk while here.
@@ -24,7 +24,7 @@ Alexander updated us on recent developments:
   [blog post](http://software-carpentry.org/blog/2016/11/gap-lesson.html),
   [more info](http://blogs.cs.st-andrews.ac.uk/alexk/2016/11/22/publishing-software-carpentry-lesson-on-gap/).
 
-Alexander left at 14:25.
+Olexandr left at 14:25.
 
 We all discussed what we've been working on and what we're doing this afternoon:
 * Michael Torpey -- `DigraphNumber` and `NumberDigraph`, with a view to

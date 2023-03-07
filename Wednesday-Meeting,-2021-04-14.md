@@ -10,7 +10,7 @@ Lecture Theatre D
 * Reinis Cirpons
 * Tom Conti-Leslie
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
@@ -30,7 +30,7 @@ Finn Buck                       | Working on the graph products project
 Reinis Cirpons                  | Working on suffix automata 
 Tom Conti-Leslie                | Working on Tietze transformations for semigroups in GAP 
 Samantha Harper                 | Working on the Schreier Sims algorithm, adding tests and documentation 
-Alexander Konovalov             | Reviewing pull requests 
+Olexandr Konovalov              | Reviewing pull requests 
 James Mitchell                  | Writing code for depth first search in C with Lea
 Lea Racine                      | Writing code for depth first search in C
 Finn Smith                      | Fixing bugs in the translations code and working with VIP participants

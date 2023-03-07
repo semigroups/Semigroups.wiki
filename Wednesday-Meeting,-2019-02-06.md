@@ -28,5 +28,5 @@ Finn Smith                | Reviewing [PR](https://github.com/gap-packages/Digra
 Michael Torpey            | Investigating [issue](https://github.com/gap-packages/Digraphs/issues/163) about reading .d6 files in Digraphs 
 
 The meeting began at about 14:10. James was attending a meeting, and arrived at
-Alex Konovalov dropped by and said that he plans to work on the GAP 4.10.1 release soon.
+Olexandr Konovalov dropped by and said that he plans to work on the GAP 4.10.1 release soon.
 James Hyde was visting and dropped by to see James Mitchell.

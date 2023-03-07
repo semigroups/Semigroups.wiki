@@ -13,7 +13,7 @@ Lecture Theatre D
 * Ewan Gilligan
 * Samantha Harper
 * Peter Ingarfield
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Chris Russel 
@@ -39,7 +39,7 @@ Luke Elliot                     |
 Ewan Gilligan                   | Working on his project on graph coloring algorithms
 Samantha Harper                 | Attending Michael's github workshop & working on the Named graphs project 
 Peter Ingarfield                | Attending Michael's github workshop
-Alexander Konovalov             | Discussing the Named graphs project
+Olexandr Konovalov              | Discussing the Named graphs project
 James Mitchell                  | Discussing and working on the Named graphs project 
 Lea Racine                      | Attending Michael's github workshop & working on the Named graphs project
 Chris Russel                    | Working on a personal project, learning javascript

@@ -11,7 +11,7 @@ Lecture Theatre D
 * Joseph Edwards
 * Ewan Gilligan
 * Harry Jack
-* Alexander Konovalov
+* Olexandr Konovalov
 * Euan Lacy
 * Andrea Lee
 * James Mitchell
@@ -33,7 +33,7 @@ Reinis Cirpons                  | Working on a libsemigroups issue
 Joseph Edwards                  | Implementing ContractEdge in Digraphs
 Ewan Gilligan                   | Starting to work on a Froidure Pin version
 Harry Jack                      | Implementing ContractEdge in Digraphs 
-Alexander Konovalov             | Working on the YangBaxter package, helping with other issues
+Olexandr Konovalov              | Working on the YangBaxter package, helping with other issues
 Euan Lacy                       | Discussing his project with Michael and James
 Andrea Lee                      | Implementing ContractEdge in Digraphs
 James Mitchell                  | Talking to people 

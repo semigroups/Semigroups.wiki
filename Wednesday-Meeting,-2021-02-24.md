@@ -12,7 +12,7 @@ Lecture Theatre D
 * Ewan Gilligan
 * Samantha Harper
 * Peter Ingarfield
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Chris Russell 
@@ -38,7 +38,7 @@ Tom Conti-Leslie                | Working on the Named graphs project
 Ewan Gilligan                   | Working on new graph coloring algorithms
 Samantha Harper                 | Working on the Named graphs project 
 Peter Ingarfield                | Reviewing the named graphs pull requests
-Alexander Konovalov             | Discussing the named graphs project with VIP participants
+Olexandr Konovalov              | Discussing the named graphs project with VIP participants
 James Mitchell                  | Discussing the named graphs project with VIP participants 
 Lea Racine                      | Working on the Named graphs project
 Chris RusselL                   | Working on a visualizer for eggbox diagrams for semigroups

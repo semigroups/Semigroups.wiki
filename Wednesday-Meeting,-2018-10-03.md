@@ -28,7 +28,7 @@ James described a nice sufficient condition for a semigroup presentation to defi
 
 Kirill dropped by to discuss a project with Markus.
 
-Alex Konovalov and Michael Torpey dropped by at around 16:00 to chat about any issues. 
+Olexandr Konovalov and Michael Torpey dropped by at around 16:00 to chat about any issues. 
 Michael's GAP package manager package now deals with dependencies.
 
 The meeting ended at about 18:00.

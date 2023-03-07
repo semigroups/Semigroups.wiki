@@ -12,7 +12,7 @@ Lecture Theatre D
 * Joseph Edwards
 * Luke Elliot
 * Ewan Gilligan
-* Alexander Konovalov
+* Olexandr Konovalov
 * Artemis Konstantinidi
 * Euan Lacy
 * Andrea Lee
@@ -36,7 +36,7 @@ Reinis Cirpons                  | Writing tests for Schreier Sims in libsemigrou
 Joseph Edwards                  | Working on dynamic arrays for libsemigroups
 Luke Elliot                     | Working on the AAA package manual
 Ewan Gilligan                   | Debugging his Froidure Pin implementation
-Alexander Konovalov             | Setting up CI for the AAA package with Luke
+Olexandr Konovalov              | Setting up CI for the AAA package with Luke
 Artemis Konstantinidi           | Adding tests for her GAP functions
 Euan Lacy                       | Discussing his project with James 
 Andrea Lee                      | Working on her VIP project

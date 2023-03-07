@@ -32,7 +32,7 @@ Joseph Edwards                  | Exploring gap packages, working on the softwar
 Luke Elliot                     | Tidying up his transitions package
 Ewan Gilligan                   | Working on a Froidure Pin implementation
 Harry Jack                      | Working on ContractEdge in Digraphs 
-Alexander Konovalov             | Attending a software sustainability workshop
+Olexandr Konovalov              | Attending a software sustainability workshop
 Andrea Lee                      | Working on testing for ContractEdge in Digraphs
 James Mitchell                  | Talking to people 
 Chinmaya Nagpal                 | Working on conda for libsemigroupspybind11 

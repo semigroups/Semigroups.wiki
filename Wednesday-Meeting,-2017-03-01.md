@@ -23,10 +23,10 @@ The meeting started at 14:05.
 Isabella Scott dropped by briefly at 14:10 to mention that she's busy this
 afternoon.
 
-Alexander gave a brief announcement:
+Olexandr gave a brief announcement:
 GAP 4.8.7 is planned to be released in March (hopefully in 1-2 weeks); it will contain [a few bugfixes](https://github.com/gap-system/gap/milestone/13?closed=1) and updates for [nearly 20 packages](https://github.com/gap-system/gap/wiki/Package-updates-status).
 
-Alexander left at 14:15.
+Olexandr left at 14:15.
 
 Everyone continued with their individual tasks, asking each other for help when
 necessary.

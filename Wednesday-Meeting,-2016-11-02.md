@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * Finn Smith
@@ -16,14 +16,14 @@ Lecture Theatre D
 
 ### Minutes ###
 
-Alexander announced GAP release plans - version 4.8.6 will be released next
+Olexandr announced GAP release plans - version 4.8.6 will be released next
 week (in order to replace version 4.8.5 which unfortunately broke
 [Smallsemi](http://www-groups.mcs.st-andrews.ac.uk/~jamesm/smallsemi.php)).
 James confirmed that we have no plans to make a Semigroups release before then.
 Version 4.8.7 will not be released before January, and will hopefully be
 followed shortly by version 4.9, which will include a new build system.
 
-Alexander announced that in January there will be a joint event
+Olexandr announced that in January there will be a joint event
 between [OpenDreamKit](http://opendreamkit.org) and [CoDiMa](http://www.codima.ac.uk) at
 the [ICMS](http://icms.org.uk), which will consist of coding sprints as well as more
 educational parts.  There are no current plans for
@@ -55,7 +55,7 @@ We discussed the status of these minutes, and where they should be kept:
 
 We decided to go with the first option for the time being.
 
-Alexander left, and we all got to work on our individual tasks, with James and
+Olexandr left, and we all got to work on our individual tasks, with James and
 Michael acting as helpers.
 
 We discussed upcoming conferences of interest, and decided to add

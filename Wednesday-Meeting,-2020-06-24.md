@@ -11,7 +11,7 @@ Lecture Theatre D
 * Tom Conti-Leslie
 * Luke Elliott
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Chris Russell
 * Maria Tsalakou

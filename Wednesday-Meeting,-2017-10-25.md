@@ -11,7 +11,7 @@ Lecture Theatre D
 * Michael Torpey
 
 ### Minutes ###
-Alexander came by to fill us in on GAP progress.  GAP 4.9 beta is in progress,
+Olexandr came by to fill us in on GAP progress.  GAP 4.9 beta is in progress,
 and should be available this year, perhaps in mid-November.  The effect on GAP
 packages is that the prim, trans and small components are now required packages.
 This change will be made in the `master` branch of GAP around the 1st November.

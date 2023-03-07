@@ -9,7 +9,7 @@ Lecture Theatre D
 * Luke Elliott
 * James Mitchell
 * Veronica Kelsey
-* Alex Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Finn Smith
 * Michael Torpey

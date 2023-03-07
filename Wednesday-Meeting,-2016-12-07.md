@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Botond Hajdara
 * Chris Russell
 * Fernando Flores Brito
@@ -17,10 +17,10 @@ Finn Smith sends his apologies by email; he has an exam this afternoon.
 
 The meeting started at 14:00.
 
-Alexander filled us in on some news on the GAP front:
+Olexandr filled us in on some news on the GAP front:
 * The Jenkins system is being updated, so package updates are not being picked up and tested
 automatically; however, there is still a nightly test of the `master` branch.
-* Alexander is now a fully qualified Software Carpentry and Data Carpentry instructor, and there may
+* Olexandr is now a fully qualified Software Carpentry and Data Carpentry instructor, and there may
 be more workshops in St Andrews in 2017.
 * An agenda for the upcoming [ICMS workshop](http://opendreamkit.org/meetings/2017-01-16-ICMS/)
 is being created now, and should feature 50% time for tutorials/demonstrations and 50% time
@@ -28,7 +28,7 @@ for coding and documentation sprints (James suggested that a Semigroups sprint c
 
 Isabella came by to say hello at 14:13, and left to work for her exams.
 
-Alexander left at 14:14.
+Olexandr left at 14:14.
 
 We all discussed what we've been working on and what we're doing this afternoon:
 * Chris Russell -- Working on code for E-Unitary inverse semigroups

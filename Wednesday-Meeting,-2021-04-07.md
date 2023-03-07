@@ -9,7 +9,7 @@ Lecture Theatre D
 * Finn Buck
 * Tom Conti-Leslie
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Finn Smith
 * Ben Spiers
@@ -27,7 +27,7 @@ Marina Anagnostopoulou-Merkouri | Working on the Schreier Sims algorithm
 Finn Buck                       | Working on the graph products project 
 Tom Conti-Leslie                | Working on Tietze transformations for semigroups in GAP 
 Samantha Harper                 | Working on the Schreier Sims algorithm 
-Alexander Konovalov             | Reviewing pull requests 
+Olexandr Konovalov              | Reviewing pull requests 
 James Mitchell                  | Working with VIP participants 
 Finn Smith                      | Fixing bugs in the translations code and working with VIP participants
 Ben Spiers                      | Working on Tietze transformations for semigroups in GAP

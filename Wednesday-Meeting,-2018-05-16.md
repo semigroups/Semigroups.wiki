@@ -5,7 +5,7 @@ Lecture Theatre D
 
 ### Attending ###
 
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Finn Smith
 * Michael Torpey

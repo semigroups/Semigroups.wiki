@@ -41,13 +41,13 @@ We have recently been working on:
 
 We discussed coding style in GAP (multi-line strings etc.)
 
-Alexander Konovalov dropped by between 14:30 and 14:40 to report news on GAP.
+Olexandr Konovalov dropped by between 14:30 and 14:40 to report news on GAP.
 The new version, GAP 4.8.7, is finalised and ready to be published, possibly
 tomorrow.
 
 Last week there was a two-day 
 [Software Carpentry workshop in St Andrews](https://alex-konovalov.github.io/2017-03-23-standrews/) 
-which Alexander and Michael taught in.  Those interested in learning more about
+which Olexandr and Michael taught in.  Those interested in learning more about
 software (particularly Bash, Git and Python) might be interested in the next
 workshop which will be in St Andrews on the 18-19 May.
 

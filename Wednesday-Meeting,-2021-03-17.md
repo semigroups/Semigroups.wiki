@@ -11,7 +11,7 @@ Lecture Theatre D
 * Tom Conti-Leslie
 * Ewan Gilligan
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
@@ -33,7 +33,7 @@ Reinis Cirpons                  | Working on suffix trees/suffix automata
 Tom Conti-Leslie                | Working on Tietze transformations for Semigroups in GAP and on the named graphs project
 Ewan Gilligan                   | Writing some tests for his graph coloring algorithms
 Samantha Harper                 | Working on Schreier Sims algorithm 
-Alexander Konovalov             | Reviewing VIP pull requests 
+Olexandr Konovalov              | Reviewing VIP pull requests 
 James Mitchell                  | Working with VIP participants 
 Lea Racine                      | Pair programming with James
 Chris Russel                    | Working on his semigroup visualizer

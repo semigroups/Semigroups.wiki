@@ -11,7 +11,7 @@ Lecture Theatre D
 * Tom Conti-Leslie
 * Ewan Gilligan
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
@@ -33,7 +33,7 @@ Reinis Cirpons                  | Working on the Named graphs project and suffix
 Tom Conti-Leslie                | Working on Tietze transformations for Semigroups in GAP
 Ewan Gilligan                   | Reading a paper
 Samantha Harper                 | Working on the Named graphs project and on Schreier Sims algorithm 
-Alexander Konovalov             | Reviewing pull requests in Digraphs
+Olexandr Konovalov              | Reviewing pull requests in Digraphs
 James Mitchell                  | Working with VIP paticipants 
 Lea Racine                      | Working on Issue 393 on Digraphs
 Finn Smith                      | Working on his paper about translations

@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * James Mitchell
@@ -23,7 +23,7 @@ We discussed the status of our various software packages.  GAP 4.9 will have a
 beta release soon, and we hope to have a new Semigroups release ready for the
 final 4.9 release.
 
-Alexander and Markus Pfeiffer recently met Max Horn, who has made a GAP pull
+Olexandr and Markus Pfeiffer recently met Max Horn, who has made a GAP pull
 request relating to a new build system, an important upcoming change to the
 system.
 
@@ -37,6 +37,6 @@ We have recently been working on:
 * **Michael Torpey** -- Writing tests and new features for libsemigroups
 * **Wilf Wilson** -- Multidigraphs and colourings for Digraphs
 
-Alexander left at 14:30.
+Olexandr left at 14:30.
 
 We all left between 17:30 and 18:30.

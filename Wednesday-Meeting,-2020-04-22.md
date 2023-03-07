@@ -7,7 +7,7 @@ Lecture Theatre D
 
 * Reinis Cirpons
 * Luke Elliott
-* Alex Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Chris Russell
 * Finn Smith

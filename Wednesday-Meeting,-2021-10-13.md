@@ -11,7 +11,7 @@ Lecture Theatre D
 * Luke Elliot
 * Ewan Gilligan
 * Harry Jack
-* Alexander Konovalov
+* Olexandr Konovalov
 * Andrea Lee
 * James Mitchell
 * Chinmaya Nagpal
@@ -33,7 +33,7 @@ Reinis Cirpons                  | Implementing the base change algorithm for per
 Luke Elliot                     | Tidying up his transitions package
 Ewan Gilligan                   | Working on a Froidure Pin implementation
 Harry Jack                      | Working on documentation for ContractEdge in Digraphs 
-Alexander Konovalov             | Marking
+Olexandr Konovalov              | Marking
 Andrea Lee                      | Talkign to James about her VIP project
 James Mitchell                  | Discussing VIP projects with the participants, finishing up Todd Coxeter in libsemigroups
 Chinmaya Nagpal                 | Working on conda for libsemigroupspybind11 

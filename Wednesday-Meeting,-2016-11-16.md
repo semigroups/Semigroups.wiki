@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * Luke Elliott
@@ -16,7 +16,7 @@ Lecture Theatre D
 Apologies from James Mitchell and Isabella Scott, who couldn't make this week's
 meeting due to other engagements.
 
-We started with an update from Alexander on the progress of GAP, and related
+We started with an update from Olexandr on the progress of GAP, and related
 information:
 
 GAP 4.8.6 was released yesterday.  Smallsemi was broken in GAP 4.8.5, and this
@@ -34,7 +34,7 @@ For those interested in Docker, the
 intends to organise a "Docker for Scientific Computing" workshop in 2017, though
 final details are not known yet.
 
-Alexander left at 14:25.
+Olexandr left at 14:25.
 
 We all discussed what we've been working on and what we're doing this afternoon:
 * Chris Russell -- Working on E-unitary inverse semigroups

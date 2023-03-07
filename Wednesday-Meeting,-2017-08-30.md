@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * James Mitchell
@@ -14,7 +14,7 @@ Lecture Theatre D
 ### Minutes ###
 The meeting started at 14:05.
 
-Alexander informed us that GAP v4.8.8 is available.  It was finished 10 days
+Olexandr informed us that GAP v4.8.8 is available.  It was finished 10 days
 ago, but has been published today - a Windows installer needed to be prepared,
 and tests needed to be validated, and a GAP release checklist was being
 composed; it still contains Semigroups 2.8.0, but the next major GAP release
@@ -22,7 +22,7 @@ should contain version 3.0 when it is released. The release checklist is
 available here:
 [[https://github.com/gap-system/gap-distribution/wiki/Release-checklist]]
 
-Markus and Alexander recently ran a GAP training course using the Software
+Markus and Olexandr recently ran a GAP training course using the Software
 Carpentry lesson, which is available for use and contributions:
 [[http://alex-konovalov.github.io/gap-lesson/]]
 
@@ -38,7 +38,7 @@ next week.
 The long-awaited GAP 4.9 release should be released this year, with a hopeful
 beta version in September.
 
-James Mitchell arrived at around 14:20.  Alexander left at around 14:35, and
+James Mitchell arrived at around 14:20.  Olexandr left at around 14:35, and
 Fernando passed him in the doorway as he arrived.
 
 Here's what we're working on:

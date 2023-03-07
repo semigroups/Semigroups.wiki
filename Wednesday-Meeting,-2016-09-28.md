@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Fernando Flores Brito
 * Finn Smith
 * Isabella Scott
@@ -15,7 +15,7 @@ Lecture Theatre D
 * Wilf Wilson
 
 ### Minutes ###
-Alexander announced the new [GAP release
+Olexandr announced the new [GAP release
 4.8.5](http://www.gap-system.org/Releases/4.8.5.html) and the success of signups
 for the [next CoDiMa school](http://www.codima.ac.uk/school2016/) in Edinburgh.
 

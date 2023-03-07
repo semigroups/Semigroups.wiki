@@ -12,7 +12,7 @@ Lecture Theatre D
 * Ewan Gilligan
 * Samantha Harper
 * Christopher Jefferson
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
@@ -34,7 +34,7 @@ Tom Conti-Leslie                | Working on Tietze transformations for Semigrou
 Ewan Gilligan                   | Writing a report for his project
 Samantha Harper                 | Working on the Schreier Sims algorithm 
 Chris Jefferson                 | Working on edge colored graphs
-Alexander Konovalov             | Preparing a Binder based demonstation 
+Olexandr Konovalov              | Preparing a Binder based demonstation 
 James Mitchell                  | Working with VIP participants 
 Lea Racine                      | Pair programming with James
 Chris Russel                    | Working on his semigroup visualizer

@@ -4,7 +4,7 @@ Lecture Theatre D
 -----------------
 
 ### Attending ###
-* Alexander Konovalov
+* Olexandr Konovalov
 * Chris Russell
 * Fernando Flores Brito
 * Finn Smith
@@ -42,7 +42,7 @@ We updated the group on what we've all been working on:
   Markus's pull request on `DigraphEdgeLabels` and beginning to work on
   improving support for non-regular ideals in the Semigroups package
 
-James, Markus, Alexander and Fernando left at 14:25 to attend Alan Logan's NBGGT
+James, Markus, Olexandr and Fernando left at 14:25 to attend Alan Logan's NBGGT
 talk on *malcharacteristic subgroups*.
 
 We continued with our individual tasks, conferring occasionally.

@@ -10,7 +10,7 @@ Lecture Theatre D
 * Luke Elliott
 * Samantha Harper
 * Peter Ingarfield
-* Alex Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Chris Russell
 * Finn Smith
@@ -35,4 +35,4 @@ Finn Smith                      | Translations of transformations, valgrinding J
 Maria Tsalakou                  | Continuing working on libsemigroups_cppyy
 Murray Whyte                    | Working on libsemigroups_cppyy automatic documentation
 
-The meeting started at about 14:05. We discussed what we had and would be working on. Alex Konovalov mentioned he is thinking about GAP 4.11.1. Michael Torpey dropped by at about 17:00 to talk about seagulls.
+The meeting started at about 14:05. We discussed what we had and would be working on. Olexandr Konovalov mentioned he is thinking about GAP 4.11.1. Michael Torpey dropped by at about 17:00 to talk about seagulls.

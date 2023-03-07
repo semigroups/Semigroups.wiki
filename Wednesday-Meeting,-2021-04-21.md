@@ -11,7 +11,7 @@ Lecture Theatre D
 * Tom Conti-Leslie
 * Ewan Gilligan
 * Samantha Harper
-* Alexander Konovalov
+* Olexandr Konovalov
 * James Mitchell
 * Lea Racine
 * Finn Smith
@@ -33,7 +33,7 @@ Reinis Cirpons                  | Working on his project on suffix trees
 Tom Conti-Leslie                | Working on Tietze transformations for semigroups in GAP 
 Ewan Gilligan                   | Making some changes to his pull request about graph coloring
 Samantha Harper                 | Working on the Schreier Sims algorithm 
-Alexander Konovalov             | Reproducing a counterexample to the unit conjecture for group rings from a paper 
+Olexandr Konovalov              | Reproducing a counterexample to the unit conjecture for group rings from a paper 
 James Mitchell                  | Talking with people and writing code for depth first search in C with Lea
 Lea Racine                      | Writing code for depth first search in C
 Finn Smith                      | Working on his interview material and working with VIP participants
