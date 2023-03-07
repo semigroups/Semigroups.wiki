@@ -46,7 +46,7 @@ The new version, GAP 4.8.7, is finalised and ready to be published, possibly
 tomorrow.
 
 Last week there was a two-day 
-[Software Carpentry workshop in St Andrews](https://alex-konovalov.github.io/2017-03-23-standrews/) 
+[Software Carpentry workshop in St Andrews](https://olexandr-konovalov.github.io/2017-03-23-standrews/) 
 which Olexandr and Michael taught in.  Those interested in learning more about
 software (particularly Bash, Git and Python) might be interested in the next
 workshop which will be in St Andrews on the 18-19 May.
