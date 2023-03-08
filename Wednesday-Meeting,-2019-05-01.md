@@ -23,5 +23,5 @@ Chris Russell             | Writing up work on counting congruence-free semigrou
 Finn Smith                | Fixing BMat enumeration 
 Murray Whyte              | Thinking about IsDigraphCore
 
-The meeting began with the Michael Torpey giving the last in a series of [GAP lessons](http://github.com/carpentries-incubator/gap-lesson/), on "Attributes and Methods".
+The meeting began with the Michael Torpey giving the last in a series of [GAP lessons](https://github.com/carpentries-incubator/gap-lesson/), on "Attributes and Methods".
 We then continued with the normal meeting until about 17:30.
