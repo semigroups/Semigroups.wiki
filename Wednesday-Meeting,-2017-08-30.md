@@ -24,7 +24,7 @@ available here:
 
 Markus and Olexandr recently ran a GAP training course using the Software
 Carpentry lesson, which is available for use and contributions:
-[[http://olexandr-konovalov.github.io/gap-lesson/]]
+[[http://github.com/carpentries-incubator/gap-lesson/]]
 
 The Postgraduate Group Theory Conference (PGTC) will be held in St Andrews in
 2018, and will include a GAP tutorial.  This year's PGTC was in Cambridge, and

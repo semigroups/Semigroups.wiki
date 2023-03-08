@@ -30,6 +30,6 @@ Chris Russell             | Mathsing
 Finn Smith                | Implementing mutable digraphs 
 
 
-The meeting began at about 14:00 with the second of a series of Software Carpentry lessons given by Olexandr Konovalov on ["Programming with GAP"](http://olexandr-konovalov.github.io/gap-lesson/).
+The meeting began at about 14:00 with the second of a series of Software Carpentry lessons given by Olexandr Konovalov on ["Programming with GAP"](http://github.com/carpentries-incubator/gap-lesson/).
 At about 15:00 the lesson concluded and we resumed our normal meeting.
 The meeting ended at about 17:45.

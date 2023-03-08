@@ -29,5 +29,5 @@ Chris Russell             | Writing up work on counting congruence free semigrou
 Finn Smith                | Mutable digraphs 
 Murray Whyte              | Looking at Digraphs issues for a task 
 
-The meeting began at about 14:10 with the third in a series of [GAP Software Carpentry lessons](http://olexandr-konovalov.github.io/gap-lesson/).
+The meeting began at about 14:10 with the third in a series of [GAP Software Carpentry lessons](http://github.com/carpentries-incubator/gap-lesson/).
 The meeting ended at about 17:45.
