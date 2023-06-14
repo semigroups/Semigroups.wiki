@@ -2,9 +2,26 @@ Each Wednesday, authors and contributors of the Semigroups and Digraphs packages
 
 ### 2023
 
+*   2023-06-14 - *No meeting*
+* [[2023-06-07|Wednesday Meeting, 2023-06-07]]
+* [[2023-05-31|Wednesday Meeting, 2023-05-31]]
+* [[2023-05-24|Wednesday Meeting, 2023-05-24]]
+* [[2023-05-17|Wednesday Meeting, 2023-05-17]]
+* [[2023-05-10|Wednesday Meeting, 2023-05-10]]
+* [[2023-05-03|Wednesday Meeting, 2023-05-03]]
+* [[2023-04-26|Wednesday Meeting, 2023-04-26]]
+* [[2023-04-19|Wednesday Meeting, 2023-04-19]]
+* [[2023-04-12|Wednesday Meeting, 2023-04-12]]
+* [[2023-04-05|Wednesday Meeting, 2023-04-05]]
+* [[2023-03-29|Wednesday Meeting, 2023-03-29]]
+*   2023-03-22 - *No meeting*
+*   2023-03-15 - *No meeting*
+* [[2023-03-08|Wednesday Meeting, 2023-03-08]]
 * [[2023-03-01|Wednesday Meeting, 2023-03-01]]
 * [[2023-02-22|Wednesday Meeting, 2023-02-22]]
+*   2023-02-15 - *No meeting*
 * [[2023-02-08|Wednesday Meeting, 2023-02-08]]
+*   2023-02-01 - *No meeting*
 * [[2023-01-25|Wednesday Meeting, 2023-01-25]]
 * [[2023-01-18|Wednesday Meeting, 2023-01-18]]
 * [[2023-01-11|Wednesday Meeting, 2023-01-11]]
