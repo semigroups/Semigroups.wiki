@@ -1,4 +1,4 @@
-Wednesday Meeting, 2023-05-31
+Wednesday Meeting, 2023-06-07
 =============================
 Lecture Theatre D
 -----------------
