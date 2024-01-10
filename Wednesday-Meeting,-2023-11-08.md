@@ -25,7 +25,7 @@ Participant    | Activity
 ---            | ---
 Joe Edwards    | Trying to optimize the rewriting system.
 Florent Hivert | Working on `hpcombi`.
-James Mitchell | Wokring on `hpcombi`, trying to make a release.
+James Mitchell | Working on `hpcombi`, trying to make a release.
 Matthew Pancer | Writing some tests.
 Finn Smith     | Looking at the matrix paper.
 Maria Tsalakou | Talking to James, thesis corrections.
