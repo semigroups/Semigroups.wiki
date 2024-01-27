@@ -28,4 +28,4 @@ Finn Smith     | Marking exams.
 Murray Whyte   | Working on personal website, discussing BMC arrangements.
 
 
-The meeting began at about 13:55, and ended at about 15:30 due to adverse weather in the lecture theatre.
+The meeting began at about 13:55, and ended at about 17:30.

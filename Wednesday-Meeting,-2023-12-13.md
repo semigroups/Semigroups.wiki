@@ -30,4 +30,4 @@ Maria Tsalakou | Doing some thesis corrections.
 Murray Whyte   | Reading Schutzenberger groups, typing up notes, doing some `libsemigroups_pybind11` refactoring.
 
 
-The meeting began at about 13:55, and ended at about 15:30 due to adverse weather in the lecture theatre.
+The meeting began at about 13:55, and ended at about 17:30.
