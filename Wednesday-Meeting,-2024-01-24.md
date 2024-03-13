@@ -29,8 +29,8 @@ Reinis Cirpons  | Working the small index paper rewrite, talking to James.
 Joe Edwards     | Documenting Knuth-Bendix, helping Andrei, getting Python bindings to work, talking to James.
 Jun Kwon        | Talking to James and Michael, looking for a task.
 Andrei Lazer    | Installing `GAP` with Joe.
-James Mitchell  | Talking to VIP participants, helping with task allocation.
 Saffron McIver  | Talking to James and Michael, looking for a task.
+James Mitchell  | Talking to VIP participants, helping with task allocation.
 Matthew Pancer  | Working on a `Graphviz` package for `GAP`.
 Daniel Pointon  | Talking to James, looking for a task.
 Oscar Raunio    | Going through group theory course notes, talking to Finn.
