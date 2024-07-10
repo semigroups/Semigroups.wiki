@@ -6,8 +6,8 @@
 
 - Joe Edwards
 - Tillman Froehlich
-- Oscar Raunio
 - Finn Smith
+- Oscar Raunio
 - River Stambaugh
 - Murray Whyte
 - Tianrun Yang
@@ -24,9 +24,9 @@
 | ----------------- | -------------------------------------------------------------------------------------------- |
 | Joe Edwards       | Working on `to_presentation` / interacting with the shadow realm                             |
 | Tillman Froehlich | Working on Rees Matrix semigroup isomorphism                                                 |
-| Oscar Raunio      | Working on dissertation.                                                                     |
 | Finn Smith        | Talking to people, and reading some various graphs                                           |
 | River Stambaugh   | Working on algorithm for determining if two $C_2$ small overlap presentations are isomorphic |
+| Oscar Raunio      | Working on dissertation.                                                                     |
 | Murray Whyte      | Thinking about something to do with partial bijections.                                      |
 | Tianrun yang      | Continuing work on improved inverse finding algorithm in GAP                                 |
 | Michael Young     | Helping people who want help, and fixing up the latests edge-weighted digraph PR             |
