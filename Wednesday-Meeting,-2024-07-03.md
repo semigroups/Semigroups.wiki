@@ -28,7 +28,7 @@
 | River Stambaugh   | Working on algorithm for determining if two $C_2$ small overlap presentations are isomorphic |
 | Oscar Raunio      | Working on dissertation.                                                                     |
 | Murray Whyte      | Thinking about something to do with partial bijections.                                      |
-| Tianrun yang      | Continuing work on improved inverse finding algorithm in GAP                                 |
+| Tianrun Yang      | Continuing work on improved inverse finding algorithm in GAP                                 |
 | Michael Young     | Helping people who want help, and fixing up the latests edge-weighted digraph PR             |
 
 The meeting began at about 14:05 and ended at about 17:00. Some attendees joined virtually from the Gather town.
