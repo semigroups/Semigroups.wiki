@@ -14,6 +14,7 @@
 - Armaan Madanmohan
 - Saffron McIver
 - James Mithchell
+- Perry Lim
 - Pramoth Ragavan
 - Alex Richardson
 - Nadim Searight
@@ -39,6 +40,7 @@ None
 | Armaan Madanmohan | Looking for task                                                               |
 | Saffron McIver    | Checking functions for DFS, and why VerticesReachable is so slow               |
 | James Mithchell   | Helping people, and working with Florent and Reinis on formal proof stuff      |
+| Perry Lim         | General computational maths work                                               |
 | Pramoth Ragavan   | Finishing work on counting AI semigroups                                       |
 | Alex Richardson   | Working on bindings for Julia                                                  |
 | Nadim Searight    | Addressing issues in the PR on WordGraphView                                   |
