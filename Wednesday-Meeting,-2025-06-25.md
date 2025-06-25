@@ -26,4 +26,4 @@
 | Joe Ward        | Debugging some GAP for counting connected graphs          |
 | Michael Young   | Working on a solver for a new card game                   |
 
-The meeting began at 14:05 and ended at about 17:00. Some attendees joined virtually from the Gather town.
+The meeting began at 14:05 and ended at about 17:00. The Gather Town was live, but no attendees joined virtually this week.
