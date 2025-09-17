@@ -40,4 +40,25 @@
 | Murray Whyte       | Reading things related to an ongoing paper                      |
 | Wilf Wilson        | Working on core GAP stuff                                       |
 
-The meeting began at 14:00 and ended at about 17:00. Some attendees joined virtually via Teams.
+The meeting began at 14:00 and ended at about 17:15. Some attendees joined virtually via Teams.
+
+As this was the first session of the semester, all of the attendees were
+encouraged to introduce themselves. This information is summarised below, sorted
+by first meeting date:
+
+| Name        | Role                                     | First meeting |
+| ----------- | ---------------------------------------- | ------------- |
+| James       | Professor, Maths                         | 2012          |
+| Michael     | Lecturer, Computer Science               | 2012          |
+| Wilf        | Former PhD student, Computer Science     | 2012          |
+| Finn        | Lecturer, Maths                          | 2016          |
+| Murray      | 4th year PhD student, Maths              | 2018          |
+| Joe Edwards | 3rd year PhD student, Maths              | 2021          |
+| Matthew     | 4th year Maths and Computer Science      | 2023          |
+| Joey        | Graduate Student (University of Arizona) | 2024          |
+| Joe Ward    | 1st Year PhD student, Maths              | 2025          |
+| Devansh     | 5th year Computer Science (VIP)          | 2025          |
+| Cora        | 4th year Maths (VIP)                     | Today         |
+| Josh        | 4th year Computer Science (VIP)          | Today         |
+| Rheya       | 4th year Computer Science (VIP)          | Today         |
+| Amelia      | 3rd year Maths (VIP)                     | Today         |
