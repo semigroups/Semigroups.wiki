@@ -50,7 +50,7 @@ by first meeting date:
 | ----------- | ---------------------------------------- | ------------- |
 | James       | Professor, Maths                         | 2012          |
 | Michael     | Lecturer, Computer Science               | 2012          |
-| Wilf        | Former PhD student, Computer Science     | 2012          |
+| Wilf        | Former PhD student, Maths                | 2012          |
 | Finn        | Lecturer, Maths                          | 2016          |
 | Murray      | 4th year PhD student, Maths              | 2018          |
 | Joe Edwards | 3rd year PhD student, Maths              | 2021          |
