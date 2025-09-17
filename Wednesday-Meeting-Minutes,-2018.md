@@ -1,0 +1,43 @@
+# Wednesday Meeting Minutes, 2018
+
+Each Wednesday, authors and contributors of the Semigroups and Digraphs
+packages, along with anyone else interested, meet to discuss and work on GAP
+problems and development. Minutes of these meetings from 2018 can be found
+below.
+
+- [[2018-12-05|Wednesday Meeting, 2018-12-05]]
+- [[2018-11-28|Wednesday Meeting, 2018-11-28]]
+- [[2018-11-21|Wednesday Meeting, 2018-11-21]]
+- [[2018-11-14|Wednesday Meeting, 2018-11-14]]
+- [[2018-11-07|Wednesday Meeting, 2018-11-07]]
+- [[2018-10-31|Wednesday Meeting, 2018-10-31]]
+- [[2018-10-24|Wednesday Meeting, 2018-10-24]]
+- [[2018-10-17|Wednesday Meeting, 2018-10-17]]
+- [[2018-10-10|Wednesday Meeting, 2018-10-10]]
+- [[2018-10-03|Wednesday Meeting, 2018-10-03]]
+- [[2018-09-26|Wednesday Meeting, 2018-09-26]]
+- [[2018-09-19|Wednesday Meeting, 2018-09-19]]
+- [[2018-09-12|Wednesday Meeting, 2018-09-12]]
+- [[2018-09-05|Wednesday Meeting, 2018-09-05]]
+- [[2018-08-29|Wednesday Meeting, 2018-08-29]]
+- [[2018-08-22|Wednesday Meeting, 2018-08-22]]
+- [[2018-08-21|Wednesday Meeting, 2018-08-15]]
+- [[2018-05-30|Wednesday Meeting, 2018-05-30]]
+- [[2018-05-16|Wednesday Meeting, 2018-05-16]]
+- [[2018-05-09|Wednesday Meeting, 2018-05-09]]
+- [[2018-05-02|Wednesday Meeting, 2018-05-02]]
+- [[2018-04-25|Wednesday Meeting, 2018-04-25]]
+- [[2018-04-18|Wednesday Meeting, 2018-04-18]]
+- [[2018-04-11|Wednesday Meeting, 2018-04-11]]
+- [[2018-04-04|Wednesday Meeting, 2018-04-04]]
+- [[2018-03-28|Wednesday Meeting, 2018-03-28]]
+- [[2018-03-21|Wednesday Meeting, 2018-03-21]]
+- [[2018-03-14|Wednesday Meeting, 2018-03-14]]
+- [[2018-03-07|Wednesday Meeting, 2018-03-07]]
+- [[2018-02-28|Wednesday Meeting, 2018-02-28]]
+- [[2018-02-21|Wednesday Meeting, 2018-02-21]]
+- [[2018-02-14|Wednesday Meeting, 2018-02-14]]
+- [[2018-02-07|Wednesday Meeting, 2018-02-07]]
+- [[2018-01-24|Wednesday Meeting, 2018-01-24]]
+- [[2018-01-17|Wednesday Meeting, 2018-01-17]]
+- [[2018-01-10|Wednesday Meeting, 2018-01-10]]
