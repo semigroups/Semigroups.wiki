@@ -16,12 +16,12 @@ problems and development. Minutes of these meetings can be found below.
 
 ### Minutes from previous years
 
-- [[Minutes from 2024|Wednesd Meeting Minutes, 2024]]
-- [[Minutes from 2023|Wednesd Meeting Minutes, 2023]]
-- [[Minutes from 2022|Wednesd Meeting Minutes, 2022]]
-- [[Minutes from 2021|Wednesd Meeting Minutes, 2021]]
-- [[Minutes from 2020|Wednesd Meeting Minutes, 2020]]
-- [[Minutes from 2019|Wednesd Meeting Minutes, 2019]]
-- [[Minutes from 2018|Wednesd Meeting Minutes, 2018]]
-- [[Minutes from 2017|Wednesd Meeting Minutes, 2017]]
-- [[Minutes from 2016|Wednesd Meeting Minutes, 2016]]
+- [[Minutes from 2024|Wednesday Meeting Minutes, 2024]]
+- [[Minutes from 2023|Wednesday Meeting Minutes, 2023]]
+- [[Minutes from 2022|Wednesday Meeting Minutes, 2022]]
+- [[Minutes from 2021|Wednesday Meeting Minutes, 2021]]
+- [[Minutes from 2020|Wednesday Meeting Minutes, 2020]]
+- [[Minutes from 2019|Wednesday Meeting Minutes, 2019]]
+- [[Minutes from 2018|Wednesday Meeting Minutes, 2018]]
+- [[Minutes from 2017|Wednesday Meeting Minutes, 2017]]
+- [[Minutes from 2016|Wednesday Meeting Minutes, 2016]]
