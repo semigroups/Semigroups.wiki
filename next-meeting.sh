@@ -1,7 +1,7 @@
 #!/bin/bash
 
 DATE=$(date +%F)
-sed -i "3i* [[$DATE|Wednesday Meeting, $DATE]]" Wednesday-Meeting-Minutes.md
+sed -i "9i* [[$DATE|Wednesday Meeting, $DATE]]" Wednesday-Meeting-Minutes.md
 git add Wednesday-Meeting-Minutes.md
 
 LAST_MEETING=$(ls Wednesday-Meeting,-* | sort | tail -1)
