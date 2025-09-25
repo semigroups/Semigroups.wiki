@@ -4,5 +4,3 @@
 - [[Building GAP with Valgrind enabled|Valgrind]]
 - [[Minutes of the Wednesday Meetings|Wednesday Meeting Minutes]]
 - [[Upcoming conferences|Conferences]]
-
-### Something else
