@@ -4,6 +4,7 @@ problems and development. Minutes of these meetings can be found below.
 
 ### 2025
 
+* [[2025-10-01|Wednesday Meeting, 2025-10-01]]
 * [[2025-09-24|Wednesday Meeting, 2025-09-24]]
 - [[2025-09-17|Wednesday Meeting, 2025-09-17]]
 - [[2025-09-10|Wednesday Meeting, 2025-09-10]]
