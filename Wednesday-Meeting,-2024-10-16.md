@@ -6,7 +6,7 @@
 
 - Reinis Cirpons
 - Joe Edwards
-- James Mithchell
+- James Mitchell
 - Pramoth Ragavan
 - Joey Ruiz
 - Finn Smith
@@ -23,7 +23,7 @@
 | --------------- | --------------------------------------------------------------------- |
 | Reinis Cirpons  | Documenting Sims for `libsemigroups_pybind11`                         |
 | Joe Edwards     | Documenting Schreier-Sims                                             |
-| James Mithchell | Teaching related stuff                                                |
+| James Mitchell  | Teaching related stuff                                                |
 | Pramoth Ragavan | Still working on Dreadnaut                                            |
 | Joey Ruiz       | Make display function and monoid character tables for Cartan Matrices |
 | Finn Smith      | Teaching things                                                       |

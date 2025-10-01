@@ -6,7 +6,7 @@
 
 - Reinis Cirpons
 - Saffron McIver
-- James Mithchell
+- James Mitchell
 - Pramoth Ragavan
 - Joey Ruiz
 - Michael Young
@@ -22,7 +22,7 @@
 | --------------- | ---------------------------------------------------------------------------------- |
 | Reinis Cirpons  | Talking to James, working on a 1-relation monoids paper.                           |
 | Saffron McIver  | Finishing digraphs DFS pull request.                                               |
-| James Mithchell | Talking to Reinis, working on a 1-relation monoids paper.                          |
+| James Mitchell  | Talking to Reinis, working on a 1-relation monoids paper.                          |
 | Pramoth Ragavan | Looking for a task.                                                                |
 | Joey Ruiz       | Trying to finish Cartan matrix pull request.                                       |
 | Michael Young   | Working on package manager and coming up with a list of project ideas for the VIP. |

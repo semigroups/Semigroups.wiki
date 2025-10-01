@@ -13,7 +13,7 @@
 - Malachi Johns
 - Armaan Madanmohan
 - Saffron McIver
-- James Mithchell
+- James Mitchell
 - Perry Lim
 - Pramoth Ragavan
 - Alex Richardson
@@ -39,7 +39,7 @@ None
 | Malachi Johns     | Finishing work relating to lattice cover                                       |
 | Armaan Madanmohan | Looking for task                                                               |
 | Saffron McIver    | Checking functions for DFS, and why VerticesReachable is so slow               |
-| James Mithchell   | Helping people, and working with Florent and Reinis on formal proof stuff      |
+| James Mitchell    | Helping people, and working with Florent and Reinis on formal proof stuff      |
 | Perry Lim         | General computational maths work                                               |
 | Pramoth Ragavan   | Finishing work on counting AI semigroups                                       |
 | Alex Richardson   | Working on bindings for Julia                                                  |

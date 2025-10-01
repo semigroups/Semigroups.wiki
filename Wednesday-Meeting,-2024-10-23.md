@@ -6,7 +6,7 @@
 
 - Reinis Cirpons
 - Joe Edwards
-- James Mithchell
+- James Mitchell
 - Olexandr Konovalov
 - Matthew Pancer
 - Pramoth Ragavan
@@ -21,8 +21,8 @@
 | Participant        | Activity                                                            |
 | ------------------ | ------------------------------------------------------------------- |
 | Reinis Cirpons     | Documenting Sims for `pybind11`                                     |
-| Joe Edwards        | Documenting SchreierSims for `libsemigroups` v3                    |
-| James Mithchell    | Finishing off a paper with Luna and Alex, or looking at FroidurePin |
+| Joe Edwards        | Documenting SchreierSims for `libsemigroups` v3                     |
+| James Mitchell     | Finishing off a paper with Luna and Alex, or looking at FroidurePin |
 | Olexandr Konovalov | Popped in briefly to find speak to James                            |
 | Matthew Pancer     | Debugging some clique stuff                                         |
 | Pramoth Ragavan    | Write some tests for dreadnaut                                      |

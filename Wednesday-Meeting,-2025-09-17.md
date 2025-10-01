@@ -8,7 +8,7 @@
 - Devansh Chopra
 - Joe Edwards
 - Josh James-lee
-- James Mithchel
+- James Mitchell
 - Rheya Monerasinghe
 - Matthew Pancer
 - Amelia Phillips
@@ -29,7 +29,7 @@
 | Devansh Chopra     | Found a task converting old GAP manuals to use GAPDoc           |
 | Joe Edwards        | Helped VIPers get setup with GAP                                |
 | Josh James-lee     | Found a task with libsemigroups and Doxygen                     |
-| James Mithchel     | Helped VIPers find tasks to work on                             |
+| James Mitchell     | Helped VIPers find tasks to work on                             |
 | Rheya Monerasinghe | Got setup with GAP                                              |
 | Matthew Pancer     | Working on dissertation                                         |
 | Amelia Phillips    | Got setup with GAP                                              |

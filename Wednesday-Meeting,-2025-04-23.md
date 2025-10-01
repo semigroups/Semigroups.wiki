@@ -8,7 +8,7 @@
 - Joe Edwards
 - Frankie Gillis
 - Saffron McIver
-- James Mithchell
+- James Mitchell
 - Alex Richardson
 - Nadim Searight
 - Joe Ward
@@ -28,7 +28,7 @@ None
 | Joe Edwards      | Fixing doc issues in libsemigroups_pybind11                                        |
 | Frankie Gillis   | Testing `IsTwoEdgeTransitive` to see which is fastest                              |
 | Saffron McIver   | Tying up loose ends for VIP, and performance tweaks for DFS things                 |
-| James Mithchell  | Helping people, specifically VIP people, and proper classes for Python bindings    |
+| James Mitchell   | Helping people, specifically VIP people, and proper classes for Python bindings    |
 | Alex Richardson  | Making the binaries for Julia things, and then maybe some group stuff              |
 | Nadim Searight   | Talk to James about Digraphs PR                                                    |
 | Joe Ward         | Looking at the group theory problem sheet, and speaking to James about diss things |

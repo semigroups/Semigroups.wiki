@@ -8,7 +8,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- James Mithchell
+- James Mitchell
 - Joey Ruiz
 - Finn Smith
 - Joe Ward
@@ -27,7 +27,7 @@
 | Reinis Cirpons   | Writing thesis, and reviewing the Mitsch order PR                   |
 | Joe Edwards      | Making tables of numbers of idempotents, and reviewing pybind11 PRs |
 | Frankie Gillis   | Waiting for PR review, otherwise will revise                        |
-| James Mithchell  | Polish remaining things with `ToddCoxeter`                          |
+| James Mitchell   | Polish remaining things with `ToddCoxeter`                          |
 | Joey Ruiz        | Working on Cartan Matrix PR                                         |
 | Finn Smith       | Some admin, and rebuilding his whole system                         |
 | Joe Ward         | Revising for the groups exam                                        |

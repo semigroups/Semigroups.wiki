@@ -10,7 +10,7 @@
 - Joe Edwards
 - Frankie Gillis
 - Josh James-lee
-- James Mithchel
+- James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
 - Joey Ruiz
@@ -31,7 +31,7 @@
 | Joe Edwards        | Helping people, and trying to merge Nadim's PR                            |
 | Frankie Gillis     | Trying to install libsemigroups                                           |
 | Josh James-lee     | Trying to parse doxygen doc and extract the code blocks                   |
-| James Mithchel     | Helping people find a task                                                |
+| James Mitchell     | Helping people find a task                                                |
 | Rheya Monerasinghe | Looking for a task                                                        |
 | Amelia Phillips    | Finishing off the software carpentry,                                     |
 | Joey Ruiz          | Working on the Cartan Matrix PR                                           |

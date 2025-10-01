@@ -5,7 +5,7 @@
 ### Attending
 
 - Joe Edwards
-- James Mithchell
+- James Mitchell
 - Pramoth Ragavan
 - Finn Smith
 - Joe Ward
@@ -20,7 +20,7 @@
 | Participant     | Activity                                                  |
 | --------------- | --------------------------------------------------------- |
 | Joe Edwards     | Refactoring RewriteTrie for better suffix link updating   |
-| James Mithchell | Chatting to people, and refactoring RewriteTrie           |
+| James Mitchell  | Chatting to people, and refactoring RewriteTrie           |
 | Pramoth Ragavan | Writing GAPDOC for semirings                              |
 | Finn Smith      | Considering how to use Koneiczny for twisted bipartitions |
 | Joe Ward        | Debugging some GAP for counting connected graphs          |

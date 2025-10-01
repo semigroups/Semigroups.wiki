@@ -11,7 +11,7 @@
 - Hannah Grewcock
 - Olexandr Konavalov
 - Saffron McIver
-- James Mithchell
+- James Mitchell
 - Lars Okkenhaug
 - Matthew Pancer
 - Pramoth Ragavan
@@ -39,7 +39,7 @@
 | Hannah Grewcock    | Getting started with GAP                                             |
 | Olexandr Konavalov | Helping with GAP and Git and general software                        |
 | Saffron McIver     | Fixing inconsistent behaviour in removing edges (VIP)                |
-| James Mithchell    | Offering help to people who need it                                  |
+| James Mitchell     | Offering help to people who need it                                  |
 | Lars Okkenhaug     | Getting started with GAP                                             |
 | Matthew Pancer     | Make cliques work with iterators                                     |
 | Pramoth Ragavan    | Working on Dreadnaut (VIP)                                           |
