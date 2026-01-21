@@ -7,7 +7,7 @@
 - Cora Aked
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - Rheya Monerasinghe
 - Amelia Phillips
 - Finn Smith
@@ -27,7 +27,7 @@
 | Cora Aked          | Working on a [pull request](https://github.com/digraphs/Digraphs/pull/880) and starting something new                           |
 | Joe Edwards        | Fixing some GitHub Actions                                                                                                      |
 | Frankie Gillis     | Working on the [DigraphMinimumCutSet pr](https://github.com/digraphs/Digraphs/pull/879)                                         |
-| Josh James-lee     | Fixing syntax errors in the code blocks of libsemigroups                                                                        |
+| Josh James-Lee     | Fixing syntax errors in the code blocks of libsemigroups                                                                        |
 | Rheya Monerasinghe | Working on the [DigraphEdgeConnectivity](https://github.com/digraphs/Digraphs/issues/856) issue                                 |
 | Amelia Phillips    | Starting on the [HamiltonianPath pr](https://github.com/digraphs/Digraphs/issues/825)                                           |
 | Finn Smith         | Working on the 2501 assessed homework                                                                                           |

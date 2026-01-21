@@ -9,7 +9,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
@@ -28,7 +28,7 @@
 | Reinis Cirpons     | Working on thesis defense                                                            |
 | Joe Edwards        | Work on WordGraphView                                                                |
 | Frankie Gillis     | Figuring out C++                                                                     |
-| Josh James-lee     | Fixing some syntax in the automatic doc testing                                      |
+| Josh James-Lee     | Fixing some syntax in the automatic doc testing                                      |
 | James Mitchell     | Talk to people, and add something to the DataStructures GAP package                  |
 | Rheya Monerasinghe | Make a start on the `DigraphEdgeConnectivity` and `DigraphArcConnectivity`           |
 | Amelia Phillips    | Try and get Digraphs installed, and test the stuff already written                   |

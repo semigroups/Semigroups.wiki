@@ -8,7 +8,7 @@
 - Devansh Chopra
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - Rheya Monerasinghe
 - Amelia Phillips
 - Joey Ruiz
@@ -29,7 +29,7 @@
 | Devansh Chopra     | Get tasks reviewed                                                         |
 | Joe Edwards        | Fix some issues with the Python Bindings and help people                   |
 | Frankie Gillis     | Write tests for incompatible WordGraphs, look into minimal cut sets        |
-| Josh James-lee     | Fixing a lot of the code examples, and semantic checking of returns        |
+| Josh James-Lee     | Fixing a lot of the code examples, and semantic checking of returns        |
 | Rheya Monerasinghe | Continue work on `DigraphEdgeConnectivity`                                 |
 | Amelia Phillips    | Go over `ViewString` and maybe starting something new                      |
 | Joey Ruiz          | Look into Cartan matrix failing PR, and work on conjugacy class package    |

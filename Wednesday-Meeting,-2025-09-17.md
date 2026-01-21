@@ -7,7 +7,7 @@
 - Cora Aked
 - Devansh Chopra
 - Joe Edwards
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Matthew Pancer
@@ -28,7 +28,7 @@
 | Cora Aked          | Got setup with GAP                                              |
 | Devansh Chopra     | Found a task converting old GAP manuals to use GAPDoc           |
 | Joe Edwards        | Helped VIPers get setup with GAP                                |
-| Josh James-lee     | Found a task with libsemigroups and Doxygen                     |
+| Josh James-Lee     | Found a task with libsemigroups and Doxygen                     |
 | James Mitchell     | Helped VIPers find tasks to work on                             |
 | Rheya Monerasinghe | Got setup with GAP                                              |
 | Matthew Pancer     | Working on dissertation                                         |

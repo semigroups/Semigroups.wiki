@@ -8,7 +8,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Joey Ruiz
@@ -29,7 +29,7 @@
 | Reinis Cirpons     | Writing research notes on automatic semigroups, and working on the GAP logo                               |
 | Joe Edwards        | Working on Nadim's PR                                                                                     |
 | Frankie Gillis     | Trying to get libsemigroups to work, and working on `compatible_word_graph`                               |
-| Josh James-lee     | Get the generated C++ files into the makefile. Discuss how we should semantically deal with code examples |
+| Josh James-Lee     | Get the generated C++ files into the makefile. Discuss how we should semantically deal with code examples |
 | James Mitchell     | Help people                                                                                               |
 | Rheya Monerasinghe | Making changes to the PR opened last week                                                                 |
 | Joey Ruiz          | Working on a new package for general conjugacy classes                                                    |

@@ -10,7 +10,7 @@
 - Hugo
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - Olexandr Konovalov
 - Saffron McIver
 - James Mitchell
@@ -35,7 +35,7 @@
 | Joe Edwards        | Trying to merge Nadim's `libsemigroups` PR                                      |
 | Hugo Legrand       | Working with Olexandr on GAP analogue for `NBGrader`                            |
 | Frankie Gillis     | Working on `word_graph::is_compatible` for `libsemigroups`                      |
-| Josh James-lee     | Working on an elegant way of testing the `libsemigroups` doxygen codeblocks     |
+| Josh James-Lee     | Working on an elegant way of testing the `libsemigroups` doxygen codeblocks     |
 | Olexandr Konovalov | Working with Hugo on GAP with Jupyter for an autograder type project            |
 | Saffron McIver     | Work on the `Bridges` Digraphs function for DFS PR                              |
 | James Mitchell     | Doing VIP things, and add openMP stuff to `libsemigroups`, and review Joey's PR |

@@ -9,7 +9,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
@@ -28,7 +28,7 @@
 | Reinis Cirpons     | Reviewing [DigraphEdgeConnectivity PR](https://github.com/digraphs/Digraphs/pull/884), and working on rocq blueprint                        |
 | Joe Edwards        | Watching the presentation, talk to James                                                                                                    |
 | Frankie Gillis     | Finishing [DigraphMinimumCutSet](https://github.com/digraphs/Digraphs/pull/879)                                                             |
-| Josh James-lee     | Doing the presentation, and finding a new issue                                                                                             |
+| Josh James-Lee     | Doing the presentation, and finding a new issue                                                                                             |
 | James Mitchell     | Listening to the presentations                                                                                                              |
 | Rheya Monerasinghe | Doing the presentation, and working on the [DigraphEdgeConnectivity PR](https://github.com/digraphs/Digraphs/pull/884)                      |
 | Amelia Phillips    | Going over some issues in the [Hamiltonian Path PR](https://github.com/digraphs/Digraphs/pull/889), and write some of the reflective report |

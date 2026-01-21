@@ -8,7 +8,7 @@
 - Devansh Chopra
 - Reinis Cirpons
 - Joe Edwards
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
@@ -30,7 +30,7 @@
 | Devansh Chopra     | Working on [PR](https://github.com/digraphs/Digraphs/pull/877) that tests preservation of weights when copying digraphs                  |
 | Reinis Cirpons     | Reviewing [Frankie's PR](https://github.com/digraphs/Digraphs/pull/879) and updating some code for rocq v9                               |
 | Joe Edwards        | Working on some `libsemigroups` issues                                                                                                   |
-| Josh James-lee     | Opening a PR for doc code example automatic testing                                                                                      |
+| Josh James-Lee     | Opening a PR for doc code example automatic testing                                                                                      |
 | James Mitchell     | Talk to VIPers and adding HPCombi support to python bindings                                                                             |
 | Rheya Monerasinghe | Finishing off work on `DigraphEdgeConnectivity` (adding more tests), and opening a PR                                                    |
 | Amelia Phillips    | Writing some testing code for new `HamiltonianPath` function                                                                             |

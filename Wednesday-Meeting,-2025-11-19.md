@@ -9,7 +9,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
@@ -30,7 +30,7 @@
 | Reinis Cirpons     | Joining remotely from France, talking to James                                                                                           |
 | Joe Edwards        | Working on `libsemigroups` and reviewing PRs                                                                                             |
 | Frankie Gillis     | Make some changes to [`DigraphMinimumCutSet` PR](https://github.com/digraphs/Digraphs/pull/879)                                          |
-| Josh James-lee     | Fix some new issues with the manual example test generation, and opening a [PR](https://github.com/libsemigroups/libsemigroups/pull/859) |
+| Josh James-Lee     | Fix some new issues with the manual example test generation, and opening a [PR](https://github.com/libsemigroups/libsemigroups/pull/859) |
 | James Mitchell     | Finish reviewing Jake's PR, and talk to other people                                                                                     |
 | Rheya Monerasinghe | Working towards a PR for [`DigraphEdgeConnectivity`](https://github.com/digraphs/Digraphs/issues/856)                                    |
 | Amelia Phillips    | Fix some formatting issues                                                                                                               |

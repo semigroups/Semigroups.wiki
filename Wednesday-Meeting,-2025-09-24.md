@@ -9,7 +9,7 @@
 - Reinis Cirpons
 - Joe Edwards
 - Frankie Gillis
-- Josh James-lee
+- Josh James-Lee
 - James Mitchell
 - Rheya Monerasinghe
 - Amelia Phillips
@@ -30,7 +30,7 @@
 | Devansh Chopra     | Working on GAPDocs                                                        |
 | Joe Edwards        | Helping people, and trying to merge Nadim's PR                            |
 | Frankie Gillis     | Trying to install libsemigroups                                           |
-| Josh James-lee     | Trying to parse doxygen doc and extract the code blocks                   |
+| Josh James-Lee     | Trying to parse doxygen doc and extract the code blocks                   |
 | James Mitchell     | Helping people find a task                                                |
 | Rheya Monerasinghe | Looking for a task                                                        |
 | Amelia Phillips    | Finishing off the software carpentry,                                     |
