@@ -1,6 +1,6 @@
 # Wednesday Meeting, 2026-01-21
 
-## Lecture Theatre D
+## Online meeting
 
 ### Attending
 
@@ -26,6 +26,6 @@
 | Jake Swent     | Talking to James and Josh about Julia stuff                                |
 | Michael Young  | Preparing lectures                                                         |
 
-The meeting began at 14:00 and ended around 17:00. Some attendees joined virtually via Teams.
+The meeting began at 14:00 and ended around 17:00. All attendees joined virtually via Teams.
 
 Fortunately, this meeting was not ended by a fire!
