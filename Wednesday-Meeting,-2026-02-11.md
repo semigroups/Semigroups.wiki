@@ -13,6 +13,7 @@
 - James Mitchell
 - Rheya Monerasinghe
 - Finn Smith
+- Andrew Stroev
 - Jake Swent
 - Anuj Thakur
 - Wilf Wilson
