@@ -54,4 +54,4 @@ they're doing this semester. This info is summarised in the table below:
 | Frankie Gillis     | 3rd Year (Maths)                                             | 2025          |
 | Jess Levine        | 4th Year (Maths + CS, Dissertation)                          | Today         |
 | Gabrielle Glass    | 4th Year (Maths + CS, Dissertation)                          | Today         |
-| Anuj Thakur        | 3rd Year (Study Abroad UC Berkley, Applied Math and CS, VIP) | Today         |
+| Anuj Thakur        | 3rd Year (Study Abroad UC Berkeley, Applied Math and CS, VIP) | Today         |
