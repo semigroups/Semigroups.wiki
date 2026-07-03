@@ -4,6 +4,7 @@ problems and development. Minutes of these meetings can be found below.
 
 ### 2026
 
+- [[2026-07-01|Wednesday Meeting, 2026-07-01]]
 - [[2026-06-24|Wednesday Meeting, 2026-06-24]]
 - [[2026-06-17|Wednesday Meeting, 2026-06-17]]
 - [[2026-06-10|Wednesday Meeting, 2026-06-10]]
