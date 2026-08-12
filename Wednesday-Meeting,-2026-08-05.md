@@ -24,7 +24,7 @@
 | Joe Edwards     | Testing `KnuthBendixBacktrack`.                                                                                           |
 | Chris Jefferson | Working on finding minimal images and canonical images of graphs within a group on the vertices.                          |
 | Jake Swent      | Working on some documentation and issues relating to the [Semigroups.jl](https://github.com/libsemigroups/Semigroups.jl). |
-| Joe Ward        | Finishing the document that explains the new graph inverse semigroups methods                                             |
+| Joe Ward        | Finishing the document that explains the new graph inverse semigroups methods.                                            |
 | Michael Young   | Working on version 2 of the [Package Manager](https://gap-packages.github.io/PackageManager/).                            |
 
 The meeting began at 14:00 and ended at 16:45. Between all the computational
