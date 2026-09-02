@@ -27,3 +27,4 @@
 | Michael Young  | Working on version 2 of the package manager.                                                           |
 
 The meeting began at 14:00 and ended at 16:45.
+
