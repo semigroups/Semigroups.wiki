@@ -26,7 +26,7 @@
 
 | Name           | Subject                                                                                                |
 | -------------- | ------------------------------------------------------------------------------------------------------ |
-| Raga           | 2nd year Computer Science and Mathematics                                                              |
+| Ragd           | 2nd year Computer Science and Mathematics                                                              |
 | William        | 2nd year Computer Science and Mathematics                                                              |
 | Bori           | 3rd year Mathematics                                                                                   |
 | Joe M          | 5th year Computer Science                                                                              |
