@@ -1,6 +1,6 @@
 # Wednesday Meeting, 2026-09-30
 
-## Lecture Theatre B
+## Lecture Theatre D
 
 ### Attending
 
@@ -42,4 +42,4 @@
 | Joe Edwards               | Heping with VIP and working on paths iterator for libsemigroups                         |
 | Joe Ward                  | Talking to James about next steps in GIS work, finalising PRs into semigroups.          |
 
-The meeting began at 14:00 and ended at 15:25.
+The meeting began at 14:00 and ended at 17:25.

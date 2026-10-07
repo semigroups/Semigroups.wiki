@@ -1,6 +1,6 @@
 # Wednesday Meeting, 2026-09-23
 
-## Lecture Theatre B
+## Lecture Theatre D
 
 ### Attending
 
