@@ -8,7 +8,7 @@
  - Rocco Giacomelli
  - Julia Lin
  - Heloise Conolly
- - Joseph M
+ - Joseph MacGowan
  - William Kenyon
  - Ragd Ahmed
  - Joseph Edwards
@@ -29,7 +29,7 @@
 | Rocco Giacomelli            | Developing understanding of git and github                                                                                        |
 | Julia Lin                   | Finished last feature and choosing a new project to work on                                                                       |
 | Heloise Conolly             | Opening a PR to complete feature and finding new project to work on.                                                              |
-| Joseph M                    | Making a separate branch of Julia repository to continue integration with libsemigroups                                           |
+| Joseph MacGowan             | Making a separate branch of Julia repository to continue integration with libsemigroups                                           |
 | William Kenyon              | Still working on digraphs code                                                                                                    | 
 | Ragd Ahmed                  | Just fixed issues and submitted PR so will be checking for issues and choosing another task                                       |
 | Joseph Edwards              | Chatting to VIPs about projects and working on path iterators for libsemigroups                                                   |
